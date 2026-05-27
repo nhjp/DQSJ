@@ -1,0 +1,1402 @@
+--- page 1 ---
+Nutritional Epidemiology
+Development of a Diet Quality Score for Japanese and Comparison
+With Existing Diet Quality Scores Regarding Inadequacy of
+Nutrient Intake
+Fumi Oono 1, Kentaro Murakami 2, **, Aya Fujiwara 2,3,4, Nana Shinozaki 2, Riho Adachi 2,
+Keiko Asakura 5, Shizuko Masayasu 6, Satoshi Sasaki 1,2, *
+1 Department of Social and Preventive Epidemiology, Division of Health Sciences and Nursing, Graduate School of Medicine, the University of Tokyo,
+Tokyo, Japan; 2 Department of Social and Preventive Epidemiology, School of Public Health, the University of Tokyo, Tokyo, Japan; 3 Department of
+Epidemiology and Prevention, Center for Clinical Sciences, National Center for Global Health and Medicine, Tokyo, Japan; 4 Department of
+Nutritional Epidemiology and Shokuiku, National Institute of Biomedical Innovation, Health and Nutrition, Tokyo, Japan; 5 Department of
+Environmental and Occupational Health, School of Medicine, Toho University, Tokyo, Japan; 6 Ikurien-naka, Ibaraki, Japan
+ABSTRACT
+Background: Few studies have explored optimal diet quality scores in Japan.
+Objectives: We developed a Diet Quality Score for Japanese (DQSJ) and examined the associations of DQSJ and existing diet quality scores
+with inadequacy of nutrient intake in Japanese adults.
+Methods: Candidate components of the DQSJ were extracted from well-established diet quality scores: Healthy Eating Index-2015 (HEI-
+2015), Alternate Healthy Eating Index-2010 (AHEI-2010), Alternate Mediterranean Diet score (AMED), and Dietary Approaches to Stop
+Hypertension (DASH). From candidates, we selected the components of the DQSJ, considering potential health effects of the components
+(from the Global Burden of Disease Study) and dietary intake in Japan. The DQSJ included 10 components: fruits, vegetables, whole grain,
+dairy, nuts, legumes, ﬁsh, red and processed meat, sugar-sweetened beverages, and sodium. We calculated the DQSJ, HEI-2015, AHEI-2010,
+AMED, DASH, and Japanese Food Guide Spinning Top score (JFGST) based on 4-d dietary records of 392 Japanese aged 20 –69 y. Inade-
+quate intakes of 21 nutrients were assessed using the DRIs for Japanese. Logistic regression was used to examine the prevalence of inad-
+equate nutrient intake according to quartiles of the scores.
+Results: All examined scores except the JFGST were moderately to strongly correlated with each other (Spearman correlation coef ﬁcients:
+0.52–0.84). They were inversely associated with the prevalence of inadequate intake of most nutrients ( n ¼ 16 for DQSJ and HEI-2015, n ¼
+13 for AHEI-2010 and DASH, n ¼ 17 for AMED, compared with n ¼ 4 for JFGST). AMED was also positively associated with the prevalence
+of inadequate sodium intake, whereas no such associations were observed for the other scores.
+Conclusions: Similar to HEI-2015, AHEI-2010, and DASH, the DQSJ was generally associated with the low prevalence of inadequate intake
+of most nutrients in Japanese adults. Further evaluations against biomarkers and health outcomes are warranted.
+Keywords: quality of diet, diet quality index, nutrient adequacy, dietary pattern, healthy diet, dietary guidelines
+Introduction
+A suboptimal diet is one of the major modi ﬁable risk factors
+contributing to death worldwide [ 1]. In recent decades,
+nutritional epidemiological research has increasingly focused on
+overall dietary intake rather than intake of speci ﬁc foods or
+nutrients [ 2, 3]. The healthiness of overall dietary intake is
+referred to as diet quality, and many scores have been developed
+to measure diet quality [ 4, 5].
+DOI of original article: https://doi.org/10.1016/j.tjnut.2023.01.004.
+Abbreviations used: AHEI, Alternate Healthy Eating Index; AMED, Alternate Mediterranean Diet; DG, tentative dietary goal for preventing lifestyle-related disease;
+DQSJ, Diet Quality Score for Japanese; EAR, estimated average requirement; HEI, Healthy Eating Index; JFGST, Japanese Food Guide Spinning Top; SSB, sugar-
+sweetened beverage.
+See corresponding article on page 608.
+* Corresponding author. E-mail address: stssasak@m.u-tokyo.ac.jp (S. Sasaki).
+** Corresponding author. E-mail address: kenmrkm@m.u-tokyo.ac.jp (K. Murakami).
+journal homepage: www.journals.elsevier.com/the-journal-of-nutrition
+https://doi.org/10.1016/j.tjnut.2022.11.022
+Received 14 July 2022; Received in revised form 21 October 2022; Accepted 18 November 2022; Available online 24 December 2022
+0022-3166/© 2022 American Society for Nutrition. Published by Elsevier Inc. All rights reserved.
+The Journal of Nutrition 153 (2023) 798 –810
+
+--- page 2 ---
+Among the various diet quality scores, only four have shown
+convincing evidence of associations with lower risk of non-
+communicable diseases: the Healthy Eating Index (HEI), Alter-
+nate Healthy Eating Index (AHEI), Mediterranean Diet score, and
+DASH score (6). The HEI, AHEI, and DASH scores were devel-
+oped using scienti ﬁc evidence related to the purpose of each
+score. The HEI measures adherence to the Dietary Guidelines for
+Americans [ 7, 8], and the AHEI was developed by modi ﬁcation
+of the HEI to improve the predictive power of chronic disease
+risk [ 9, 10]. The DASH score originated from the diet recom-
+mended in the DASH trial to reduce blood pressure [ 11–13]. In
+contrast, the Mediterranean diet score originated from dietary
+patterns observed in the Mediterranean region during the 1960s,
+where cardiovascular mortality was low [ 14, 15]. Although the
+scores differ in their development process and components, a
+large body of evidence has shown that all four have protective
+associations with mortality and noncommunicable diseases such
+as cardiovascular disease, type 2 diabetes, and total cancer in
+various populations [6, 16, 17]. This, in turn, suggests that these
+scores capture critical aspects of diet associated with the pre-
+vention of these diseases.
+Although the HEI, AHEI, Mediterranean diet score, and DASH
+were primarily developed in Western countries, given that
+healthy dietary patterns in Japan were generally similar to those
+in Western countries [ 18], they have the possibility of capturing
+the diet quality of Japanese. On the other hand, there are marked
+differences in intakes of some food groups and nutrients between
+Japan and Western countries. Compared with Americans, for
+instance, Japanese have high intakes of vegetables, seafood and
+plant food, re ﬁned grain, and sodium, and low intakes of whole
+grain, added sugar, and SFAs [ 19]. Considering that the assess-
+ment of diet quality within a population needs to take account of
+the dietary intake of the population [ 20], it is largely unknown
+whether the four scores can capture the diet quality of Japanese.
+To date, however, few studies have calculated the four scores in
+Japan [ 19, 21–26].
+In Japan, several scores have been developed in consideration
+of the Japanese diet [ 27–40], but none has been developed on
+the basis of the health effects of each component in the scores.
+For example, the Japanese Food Guide Spinning Top (JFGST)
+score [ 36–41], one of the most frequently used scores in Japan,
+was based on Japanese dish- and food-based guidelines. This
+guideline was not developed using scienti ﬁc literature about the
+relationship between dietary intake and health outcomes [ 42]
+and may consequently fail to capture critical aspects of diet
+quality. Indeed, among the ﬁve highest dietary risk factors
+contributing to death in Japan proposed by the Global Burden of
+Disease Study [ 43], the JFGST score includes only two risk fac-
+tors (vegetables and fruits) and does not consider the other 3
+(sodium, whole grain, and nuts and seeds).
+The unique characteristics of Japanese dietary intake and the
+favorable health status and longevity of Japanese have led to
+global interest in the Japanese diet [ 44, 45]. An optimal score to
+assess diet quality in Japan would add insights to diet and
+health-related research worldwide. Given the mix of dietary
+similarities and differences between Japan and Western coun-
+tries, we speculated that an appropriate score to assess the diet
+quality of Japanese may be developed using the HEI, AHEI,
+Mediterranean diet score, and DASH in combination with Japa-
+nese dietary intake data and potential health effects in Japan.
+Therefore, the primary objective of this study was to develop a
+DQSJ and to examine associations of the newly developed score
+and the HEI, AHEI, Mediterranean diet score, DASH, and JFGST
+score with the inadequacy of nutrient intake in Japanese adults.
+The secondary objective was to examine associations between
+the scores and participant characteristics and intakes of food
+groups and nutrients.
+Methods
+Study design and participants
+The study was based on data from a survey conducted be-
+tween February and March 2013 in 20 study areas covering 23 of
+Japan’s 47 prefectures. The main aim of this survey was to es-
+timate the sodium intake of Japanese adults using urine collec-
+tions. The details of the survey have been described elsewhere
+[46, 47]. Brie ﬂy, the targeted population was men and women
+aged 20–69 y living in Japan. Initially, 200 dietitians working at
+separate welfare facilities in the 20 study areas were recruited as
+research dietitians. Among them, 199 dietitians recruited non-
+dietitian coworkers as study participants. Neighbors and ac-
+quaintances of the research dietitians were also recruited as
+participants aged over 60 y. Each area included four men and
+four women from each of ﬁve 10-y age groups (20 –29, 30 –39,
+40–49, 50 –59, and 60 –69 years) in the recruitment process,
+resulting in the recruitment of 800 participants. Exclusion
+criteria were licensed dietary or medical professionals; less than
+six months’ residence in the prefecture or adjacent prefecture in
+which the facility was located (workplace at the time of the
+study); under dietary therapy prescribed by a doctor or dietitian
+in the year before the survey; pregnant or lactating women; and
+history of educational admission for diabetes mellitus. A total of
+395 men and 396 women gave written informed consent. They
+were asked to answer questionnaires about demographic factors
+and lifestyle habits, including body height, body weight, and
+smoking status. BMI was calculated using self-reported height
+and body weight. Participants were categorized as nonsmokers
+(never smokers or ex-smokers who had not smoked for >1 y) and
+current smokers. In consideration of funding limitations, dietary
+records were requested from nearly half of the participants ( n ¼
+400) and were completed by 392 participants. This study was
+conducted according to the guidelines of the Declaration of
+Helsinki. The study purpose and protocol were explained before
+the study, and written informed consent was obtained from all
+participants. The study protocol was approved by the committee
+of the University of Tokyo, Faculty of Medicine (No. 10005). A
+speciﬁc sample-size calculation was not conducted in this study.
+Dietary data
+Dietary data were collected using a four-nonconsecutive-day
+weighed dietary record consisting of three working days and
+one non-working day. Each participant was provided with a
+digital scale, measuring spoon and cup, recording sheets, and a
+manual for the dietary record. The research dietitians explained
+the recording method verbally. Participants were asked to weigh
+and record all items eaten or drunk, both in and out of the home.
+When weighing was dif ﬁcult (e.g., eating out), they were asked
+to record the brand name of the food, the consumed portion size,
+and the details of leftovers. The recording sheets for each survey
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+799
+
+--- page 3 ---
+day were submitted directly to the research dietitian after
+recording. Research dietitians then reviewed these sheets as soon
+as possible and obtained additional information from each
+participant when necessary. Two dietitians at the central of ﬁce
+of the survey recon ﬁrmed all collected records. Individual food
+items were coded based on the Standard Tables of Food
+Composition in Japan, 2015 [ 48], and nutritional values were
+calculated. Intakes of added sugar and trans fat were calculated
+using a composition database [ 49, 50]. Dry weight of whole
+grain, such as brown rice before cooking, buckwheat ﬂour in
+buckwheat noodles, or whole grain ﬂour in bread, was estimated
+using information concerning ingredients and weight change in
+cooking in Standard Tables of Food Composition in Japan. Di-
+etary supplements were not used in the calculation of dietary
+intake.
+Development of the DQSJ
+The Diet Quality Score for Japanese (DQSJ) was developed in
+three steps. First, we listed candidate components derived from
+the components of the four well-established scores. Second, from
+the list of candidate components, we selected the components of
+the DQSJ. In this step, we sought to select mainly food groups
+because a food-based score is easy to use in health promotion
+[20]. Finally, we developed the scoring system.
+List of candidate components
+The candidate components were derived from the compo-
+nents of the four well-established diet quality scores: HEI, AHEI,
+Mediterranean diet score, and DASH score. For HEI and AHEI,
+we used the latest versions (HEI-2015 [ 8] and AHEI-2010 [ 10]).
+The Alternate Mediterranean Diet Index (AMED) [ 51] and
+Fung’s DASH score [ 52] were chosen owing to their wide use in
+studies [53, 54]. Details on the components of the four scores are
+provided in Supplemental Table 1 . From these scores, we listed
+18 candidate components: fruits, vegetables, whole grain, so-
+dium, nuts, dairy, legumes, red and processed meat, ﬁsh (or
+seafood), sugar-sweetened beverages (SSBs), ratio of PUFA and
+MUFA to SFA (or ratio of PUFA to SFA), total protein foods,
+reﬁned grain, n-3 fatty acid, PUFA, SFA, trans fat, and added
+sugar. Alcohol was not included in the list because it was
+considered a lifestyle factor rather than a dietary component in
+some previous studies [ 55, 56].
+Selection of components
+First, we selected components that would have critical health
+effects in Japan as well as worldwide. Selection from the list was
+mainly based on the four well-established diet quality scores and
+the Global Burden of Disease Study [ 43]. In the Global Burden of
+Disease Study, 15 dietary risk factors were selected and ranked
+according to their attribution to death. This ranking was based
+on meta-analyses of the relationships between dietary intake and
+mortality worldwide and dietary intake data in each country. We
+selected components identiﬁed in /C21 2 of the four well-established
+diet quality scores and the 10 highest risk factors in the Global
+Burden of Disease (i.e., fruits, vegetables, whole grain, sodium,
+nuts, and dairy).
+For the selection of other components, we also accounted
+for dietary intake in Japan using the dietary record data from
+392 Japanese adults, as well as dietary intake data in previous
+studies [ 57, 58]. We considered the distribution of intakes of
+candidate components to prioritize inclusion of components
+with suboptimal intake in Japan. Additionally, to select food
+groups rather than nutrients as much as possible, we priori-
+tized food groups that contributed to intakes of candidate nu-
+trients using the dietary record data. Because the four
+well-established scores varied in their de ﬁnition of each food
+group, foods were not categorized into food groups, but rather
+into food subgroups according to nutritional values and culi-
+nary use ( Supplemental Table 2 ). Then, the contribution of
+food subgroup sources to each nutrient was calculated and
+listed until the cumulative contribution reached 80% ( Supple-
+mental Table 3 ). Through this process, legumes, red and pro-
+cessed meat, ﬁsh, and SSBs were selected owing to concerns
+about their intake in Japan and their signi ﬁcant contribution to
+the intakes of candidate nutrients. On the other hand, PUFA,
+MUFA, SFA, and their ratio were excluded because the com-
+ponents already selected (i.e., ﬁsh, legume, and red and pro-
+cessed meat) contributed to the intakes of these nutrients.
+Candidate components identi ﬁed in only one of the
+well-established diet quality scores were also excluded.
+As a result, the following 10 components were selected for the
+DQSJ: 1) fruits; 2) vegetables; 3) whole grain; 4) dairy; 5) nuts; 6)
+legumes; 7) ﬁsh; 8) red and processed meat; 9) SSBs; and 10)
+sodium. Details of the selection or exclusion of candidate com-
+ponents are described in Supplemental Table 4 . Food items
+included in each component were decided mainly on the basis of
+the de ﬁnitions of the components in the four well-established
+diet quality scores ( Supplemental Table 1 ) and in previous re-
+views [59, 60] as well as the potential health effects of each food
+[61–70]. Examples of food items and other detailed explanations
+are provided in Supplemental Table 5 .
+Scoring system
+Each component included in the DQSJ was assigned a value of
+0–3 according to quartile intake in the population, with 3 indi-
+cating optimal intake. However, cut-off values of quartile intake
+were not used for whole grain, nuts, and SSBs because over one
+quartile of the participants did not consume them. Therefore,
+nonconsumers received 0 points for whole grain and nuts and 3
+points for SSBs, whereas consumers were scored according to
+tertile intake among consumers. Table 1 shows the sex-speci ﬁc
+cut-off values of each component within this population. The
+total score was the sum of the 10 components, giving a possible
+range of 0 –30, with a higher score indicating a better diet
+quality. The intake of each component was not adjusted for en-
+ergy intake because the DQSJ calculated using energy adjust-
+ment components (per 1000 kcal) showed similar results
+(Spearman correlation coef ﬁcients between the DQSJ with and
+without energy adjustment were 0.96 for both men and women.)
+Calculation of ﬁve existing Diet Quality Scores
+We calculated four established scores: HEI-2015, AHEI-2010,
+AMED, and DASH ( Supplemental Table 1 ), as well as JFGST. For
+all scores, a higher score means a higher diet quality. Total
+possible score ranges were 0 –100 for HEI-2015, 1 –110 for AHEI-
+2010, 0 –9 for AMED, 8 –40 for DASH, and 0 –60 for JFGST.
+HEI-2015 included nine favorable components (total fruits,
+whole fruits, total vegetables, greens and beans, whole grain,
+dairy, total protein, seafood and plant protein foods, and ratio of
+PUFA and MUFA to SFA) and four unfavorable components
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+800
+
+--- page 4 ---
+(reﬁned grain, sodium, SFA, and added sugars) [ 8]. AHEI-2010
+included four favorable components (whole fruits, vegetables,
+nuts and legumes, and PUFA), four unfavorable components (red
+and processed meat, SSBs, sodium, and trans fat), and three
+components with optimal range intake (alcohol, long-chain (n-3)
+fat and whole grain) [ 10]. AMED included seven favorable
+components (fruits, vegetables, whole grain, nuts, legumes, ﬁsh,
+and ratio of MUFA to SFA), one unfavorable component (red and
+processed meat), and one component with optimal intake range
+(alcohol) [ 51]. Fung ’s DASH score included ﬁve favorable
+components (fruit and fruit juices, vegetables, whole grain,
+low-fat dairy, and nuts and legumes), and three unfavorable
+components (sodium, red and processed meat, and SSBs) [ 52].
+The JFGST score consisted of six components (grain dishes,
+vegetable dishes, ﬁsh and meat dishes, fruits, milk, and snack
+and alcoholic beverages). We calculated the JFGST score using a
+procedure developed by Nishimura et al. [ 37]. For each
+component, a maximum score (10 points) is assigned to intake
+within the recommended amount range ( Supplemental Table 6 ).
+Associations with participant characteristics and
+dietary intake
+The six diet quality scores (DQSJ, HEI-2015, AHEI-2010,
+AMED, DASH, and JFGST) were calculated based on the 4-
+d dietary record. We then examined the associations with
+participant characteristics (sex, age, BMI, energy intake, and
+smoking status), intakes of foods and nutrients, and inadequacy
+of nutrient intakes. To assess inadequacy of nutrient intakes, the
+nutrient intakes were compared with age- and sex-speci ﬁc
+reference values in the DRIs for Japanese 2020 [ 71] or World
+Health Organization recommendations [ 72, 73]. We used the
+estimated average requirement (EAR) or tentative dietary goal
+Table 1
+Components and sex-speci ﬁc scoring criteria of the Diet Quality Score for Japanese (DQSJ) in the study population (392 Japanese adults)
+Component Men Women
+Score Score
+0 1230123
+Fruits, n 49 49 49 49 49 49 49 49
+median
+(range)
+0.2
+(0–1.3)
+11
+(1.4–23)
+43
+(23–69)
+131
+(71–256)
+2
+(0–12.8)
+27
+(13.8–44)
+65
+(45–93)
+171
+(94–491)
+Vegetables, n 49 49 49 49 49 49 49 49
+median
+(range)
+121
+(29–169)
+206
+(170–239)
+273
+(240–307)
+392
+(308–653)
+126
+(58–170)
+200
+(171–233)
+266
+(234–314)
+405
+(317–694)
+Whole grain 1,2, n 142 17 19 18 136 19 21 20
+Median
+(range)
+0
+(0–0)
+4.8
+(0–10)
+15
+(11–20)
+56
+(20–259)
+0
+(0–0)
+1.6
+(0.7–3)
+6.3
+(3–12)
+28
+(12–113)
+Dairy, n 49 49 49 49 49 49 49 49
+Median
+(range)
+1.3
+(0–5.0)
+17
+(5.8–39)
+66
+(39–104)
+199
+(115–426)
+5.7
+(0–20.0)
+36
+(20.2–52)
+72
+(53–97)
+190
+(99–395)
+Nuts 1, n 166 10 10 10 159 13 12 12
+Median
+(range)
+0
+(0–0)
+0.7
+(0.4–1.7)
+4
+(1.8–10)
+22
+(10–42)
+0
+(0–0)
+0.9
+(0.2–1.3)
+3.1
+(2.0–5.5)
+11
+(5.8–20)
+Legumes, n 49 49 49 49 49 49 50 48
+Median
+(range)
+8.4
+(0–18.8)
+30
+(19–38)
+54
+(39–72)
+122
+(74–340)
+9.6
+(0–20.8)
+30
+(21–38)
+53
+(39–67)
+118
+(68–293)
+Fish, n 51 47 49 49 49 49 49 49
+Median
+(range)
+9.3
+(0–20)
+36
+(21–47)
+58
+(48–71)
+102
+(72–207)
+6.6
+(0–16.9)
+26
+(17.5–34)
+44
+(35–57)
+83
+(58–180)
+Red and processed meat, n 49 49 49 49 49 49 50 48
+Median
+(range)
+135
+(99–242)
+82
+(66–98)
+56
+(44–65)
+27
+(3.3–43)
+93
+(67–161)
+54
+(44–66)
+35
+(27–43)
+17
+(0–26)
+SSBs, n 44 45 44 63 45 46 45 60
+Median
+(range)
+452
+(267–1200)
+178
+(110–256)
+63
+(25–109)
+0
+(0–0)
+351
+(188–759)
+121
+(73–185)
+38
+(1–70)
+0
+(0–0)
+Sodium, n 49 49 49 49 49 49 49 49
+Median
+(range)
+5.8
+(5.0–10.5)
+4.7
+(4.5–4.9)
+4.1
+(3.6–4.4)
+3.1
+(2.0–3.5)
+5.0
+(4.4–8.2)
+3.9
+(3.6–4.3)
+3.2
+(3.0–
+3.5)
+2.5
+(1.5–2.9)
+SSB, sugar-sweetened beverage. Values are g/d. The food subgroups included in each component are described in Supplemental Table 5 .
+1 Zero points were assigned to nonconsumers, whereas 1 to 3 points were assigned to consumers according to tertile intake among consumers.
+2 Dry-weight of whole grain included in grain foods.
+Table 2
+Spearman correlation coef ﬁcients between six diet quality scores in
+Japanese adults ( n ¼ 392)
+DQSJ HEI
+-2015
+AHEI
+-2010
+AMED DASH JFGST
+DQSJ 1 ——— ——
+HEI-2015 0.61 1 —— ——
+AHEI-2010 0.73 0.52 1 —— —
+AMED 0.68 0.59 0.55 1 ——
+DASH 0.84 0.59 0.70 0.58 1 —
+JFGST 0.23 0.16 0.15 0.09 0.28 1
+AHEI, Alternate Healthy Eating Index; AMED, Alternate Mediterranean
+Diet; DQSJ, Diet Quality Score for Japanese; HEI, Healthy Eating Index;
+JFGST, Japanese Food Guide Spinning Top. All scores were correlated
+with P < 0.05 except for the correlation between AMED and JFGST ( P
+¼ 0.069).
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+801
+
+--- page 5 ---
+for preventing lifestyle-related disease (DG) to assess inadequate
+intakes of nutrients, except added sugar. The EAR is de ﬁned as
+“the estimated intake amount that meets the requirements of
+50% of the individuals belonging to an age or sex group, ”
+whereas the DG is de ﬁned as “the nutrient intake amount Jap-
+anese people should aim for to prevent lifestyle-related diseases
+in the foreseeable future [ 74].” Participants whose nutrient
+intake was lower than the EAR were considered to have inade-
+quate intake of nutrients, except iron. Because of the seriously
+skewed distribution in requirements in menstruating women
+[75], and assuming an iron absorption rate of 15%, intake below
+9.3 mg/d [probability of >50% inadequacy [ 73]] was
+Table 3
+Characteristics of participants by quartile of six diet quality scores in Japanese adults ( n ¼ 392)1
+Quartile 1 Quartile 2 Quartile 3 Quartile 4 P
+DQSJ
+N (men/women) 96 (43/53) 104 (54/50) 84 (45/39) 108 (54/54) 0.65
+Mean score (range)
+Men 7.8 (5 –9) 11.1 (10 –12) 14.1 (13 –15) 18.1 (16 –25) -
+Women 8.1 (3 –10) 12.1 (11 –13) 14.4 (14 –15) 17.9 (16 –25)
+Age (y) 37.7 /C6 11.3 40.6 /C6 11.6 48.0 /C6 14.2 51.7 /C6 11.6 <0.001
+BMI (kg/m 2) 22.8 /C6 3.8 23.7 /C6 4.0 23.3 /C6 3.5 23.3 /C6 3.2 0.36
+Energy intake (kcal/d) 2210 /C6 450 2080 /C6 510 2160 /C6 520 2160 /C6 470 0.61
+Nonsmokers 59 (61.5%) 70 (67.3%) 63 (75.0%) 99 (91.7%) <0.001
+HEI-2015
+N (men/women) 98 (49/49) 98 (49/49) 98 (49/49) 98 (49/49) 1.00
+Mean score (range)
+Men 41.5 (22.2 –45.4) 48.0 (45.7 –50.1) 52.6 (50.2 –55.6) 60.3 (55.8 –75.5) -
+Women 42.9 (27.0 –46.5) 48.2 (46.6 –50.1) 53.7 (50.2 –56.0) 61.0 (56.1 –77.2)
+Age (y) 38.4 /C6 11.5 41.5 /C6 13.4 46.2 /C6 13.0 51.9 /C6 11.5 <0.001
+BMI (kg/m 2) 23.8 /C6 4.3 23.2 /C6 3.1 22.7 /C6 3.4 23.5 /C6 3.7 0.18
+Energy intake (kcal/d) 1980 /C6 420 2210 /C6 520 2110 /C6 480 2220 /C6 490 0.002
+Nonsmokers 62 (63.3%) 73 (74.5%) 76 (77.6%) 80 (81.6%) 0.003
+AHEI-2010
+N (men/women) 98 (49/49) 98 (49/49) 98 (49/49) 98 (49/49) 1.00
+Mean score (range)
+Men 42.8 (30.8 –47.6) 50.8 (47.7 –53.4) 57.5 (53.5 –61.4) 65.9 (61.5 –75.7) -
+Women 45.3 (33.4 –49.6) 52.6 (49.7 –55.8) 59.1 (55.9 –62.2) 68.4 (62.3 –84.7)
+Age (y) 38.2 /C6 11.8 41.9 /C6 12.1 47.6 /C6 13.0 50.3 /C6 13.2 <0.001
+BMI (kg/m 2) 23.5 /C6 4.1 23.1 /C6 3.8 23.4 /C6 3.5 23.0 /C6 3.2 0.74
+Energy intake (kcal/d) 2190 /C6 510 2160 /C6 500 2120 /C6 510 2060 /C6 420 0.26
+Nonsmokers 64 (65.3%) 65 (66.3%) 74 (75.5%) 88 (89.8%) 0.003
+AMED
+N (men/women) 115 (56/59) 76 (40/36) 104 (37/67) 97 (63/34) <0.001
+Mean score (range)
+Men 1.6 (0 –2) 3.0 (3) 4.0 (4) 5.6 (5 –8) -
+Women 1.6 (0 –2) 3.0 (3) 4.5 (4 –5) 6.3 (6 –7)
+Age (y) 37.7 /C6 11.3 40.6 /C6 11.6 48.0 /C6 14.2 51.7 /C6 11.6 <0.001
+BMI (kg/m 2) 22.8 /C6 3.8 23.7 /C6 4.0 23.3 /C6 3.5 23.3 /C6 3.2 0.36
+Energy intake (kcal/d) 2040 /C6 460 2140 /C6 510 2030 /C6 460 2330 /C6 480 <0.001
+Nonsmokers 73 (63.5%) 54 (71.1%) 85 (81.7%) 79 (81.4%) 0.005
+DASH
+N (men/women) 96 (51/45) 101 (48/53) 107 (52/55) 88 (45/43) 0.86
+Mean score (range)
+Men 16.5 (11 –18) 20.1 (19 –21) 23.0 (22 –24) 27.5 (25 –33) -
+Women 16.5 (11 –18) 20.2 (19 –21) 23.5 (22 –25) 28.4 (26 –33)
+Age (y) 39.4 /C6 11.9 43.0 /C6 12.4 44.6 /C6 14.0 51.8 /C6 12.1 <0.001
+BMI (kg/m 2) 23.3 /C6 3.5 23.6 /C6 4.4 23.0 /C6 3.2 23.3 /C6 3.4 0.70
+Energy intake (kcal/d) 2230 /C6 510 2140 /C6 490 1990 /C6 440 2170 /C6 480 0.003
+Nonsmokers 58 (60.4%) 70 (69.3%) 86 (80.4%) 77 (87.5%) <0.001
+JFGST
+N (men/women) 98 (49/49) 98 (49/49) 98 (49/49) 98 (49/49) 1.00
+Mean score (range)
+Men 25.0 (17.4 –29.0) 32.1 (29.1 –34.9) 38.2 (35.0 –40.9) 45.1 (41.1 –57.0) -
+Women 28.3 (18.0 –32.8) 35.0 (32.8 –37.4) 39.8 (37.6 –42.4) 47.1 (42.5 –55.9)
+Age (y) 41.5 /C6 12.5 44.8 /C6 13.2 42.8 /C6 14.1 49.0 /C6 12.5 <0.001
+BMI (kg/m 2) 23.5 /C6 4.0 23.2 /C6 3.5 23.1 /C6 3.9 23.3 /C6 3.2 0.90
+Energy intake (kcal/d) 2290 /C6 580 2110 /C6 500 2170 /C6 430 2050 /C6 390 0.002
+Nonsmokers 65 (66.3%) 74 (75.5%) 74 (75.5%) 78 (79.6%) 0.18
+AHEI, Alternate Healthy Eating Index; AMED, Alternate Mediterranean Diet; DQSJ, Diet Quality Score for Japanese; HEI, Healthy Eating Index;
+JFGST, Japanese Food Guide Spinning Top. Values are means /C6 SD for age, BMI, and energy intake and number (%) for nonsmokers. P values were
+obtained using the χ2 test for sex and current smokers, and analysis of variance for age, BMI, and energy intake.
+1 Participants were divided using sex-speci ﬁc quartiles of the scores.
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+802
+
+--- page 6 ---
+considered inadequate among women aged 20–49 y. The DGs are
+given for macronutrient balance (percentage of energy from
+protein, total fat, saturated fat, and carbohydrate), dietary ﬁber,
+sodium, and potassium. For these seven nutrients with DGs,
+participants whose usual intakes were outside the range of the
+corresponding DG values were considered to have inadequate
+intake. These reference values and the prevalence of inadequate
+intakes in this population are shown in Supplemental Table 7 .
+For added sugar, participants whose intake accounted for 5%
+and 10% energy or more were considered to have inadequate
+intake on the basis of the recommendations of the World Health
+Organization [ 72] due to the lack of a reference value in Japa-
+nese DRIs.
+Statistical analysis
+Descriptive values of variables were presented as means and
+standard deviations (SDs) or percentages. The associations be-
+tween individual components of the DQSJ were examined using
+Spearman correlation coef ﬁcients. To investigate the contribu-
+tion of each component of the DQSJ to the interindividual
+variation of the total DQSJ, standardized regression coef ﬁcients
+and squared semipartial correlation coef ﬁcients were calculated
+using multivariable regression analysis. Associations between
+the diet quality scores were examined using Spearman correla-
+tion coefﬁcients. Differences in participant characteristics across
+the sex-speciﬁc quartile of the scores were compared using the
+χ2
+test or analysis of variance. We calculated Spearman correlation
+coefﬁcients between the diet quality scores and intakes of food
+groups and nutrients. Prevalence of inadequate nutrient intake
+across the sex-speci ﬁc quartiles of the scores was investigated
+using logistic regression analysis. In the regression analysis, we
+used mean values of scores of each quartile as independent
+variables. All statistical analyses were performed using the SAS
+statistical software (version 9.4, SAS Institute Inc.), with 2-tailed
+P values < 0.05 considered statistically signi ﬁcant.
+Results
+The mean (SD) of age, BMI, and energy intake of participants
+was 44.5 (13.4) y, 23.3 (3.6) kg/m 2, and 2128 (487) kcal/d,
+respectively. The number (%) of nonsmokers was 291 (74.2%).
+For nutrient intakes, mean daily intake was 14.1% energy for
+protein, 28.0% energy for fat, and 53.5% energy for carbohy-
+drate ( Supplemental Table 8 ).
+Spearman correlation coef ﬁcients among intakes of individ-
+ual components of DQSJ were not strong ( r ¼/C0 0.09 to 0.42).
+Moderate correlations were observed between vegetables and
+sodium ( r ¼ 0.42), ﬁsh and sodium ( r ¼ 0.36), and vegetables
+and legumes ( r ¼ 0.33) ( Supplemental Table 9 ). Additionally,
+each component explained the signi ﬁcant unique variance of the
+DQSJ (squared semipartial correlation coef ﬁcients ¼
+0.015–0.075) ( Supplemental Table 10 ).
+The mean (SD) of the diet quality scores were as follows: 13.0
+(3.98) for DQSJ; 51.0 (7.47) for HEI-2015; 55.3 (9.19) for AHEI-
+2010; 3.64 (1.73) for AMED; 21.9 (4.31) for DASH; and 36.3
+(7.74) for JFGST. Signi ﬁcant positive correlations were found
+between all scores, except between AMED and JFGST ( P ¼
+0.069). The DQSJ, HEI-2015, AHEI-2010, AMED, and DASH
+were moderately to strongly correlated with each other ( r ¼
+0.52–0.84). The JFGST was weakly correlated with the other 5
+scores ( r ¼ 0.09–0.28) (Table 2 ).
+Table 3 shows the associations between the diet quality scores
+(by quartile) and participant characteristics. Although partici-
+pants were categorized according to sex-speci ﬁc quartiles of
+scores, the percentage of men and women differed by quartile of
+AMED because of the small range of possible scores. Participants
+with higher scores were more likely to be older and nonsmokers
+for all diet quality scores, except there was no signi ﬁcant asso-
+ciation between the JFGST and smoking status. BMI was not
+associated with any of the diet quality scores. An association
+with energy intake was found for HEI-2015, AMED, DASH, and
+JFGST.
+Table 4 shows Spearman correlation coefﬁcients between diet
+quality scores and intake of food groups. All scores were positively
+correlated with intakes of fruits and vegetables and negatively with
+red and processed meat. Generally, DQSJ, HEI-2015, AHEI-2010,
+AMED, and DASH showed similar results. These ﬁve were posi-
+tively correlated with intakes of legumes, ﬁsh, sugar and syrup,
+whole grain (except AHEI-2010), dairy (except AMED), and nuts
+(except DASH), and negatively with SSB intakes (except AMED).
+The JFGST was not correlated with intakes of whole grain, nuts,
+legumes, and sugar and syrups, but it was positively correlated with
+dairy intake and negatively correlated with ﬁsh intake.
+The DQSJ, HEI-2015, AHEI-2010, AMED, and DASH also
+showed similar correlations with nutrient intake ( Supplemental
+Table 11 ). For example, they were positively correlated with
+intakes of protein; n-3 fatty acids (except DASH); total ﬁber;
+riboﬂavin (except AHEI-2010); niacin (except DASH); vitamins
+A, B
+6,B 12, C, D, and K; folate; potassium; calcium; magnesium
+iron; and copper. Additionally, they were negatively correlated
+with SFA intake. Sodium intake was not correlated with DQSJ,
+HEI-2015, AHEI-2010, and DASH despite the fact that sodium
+was the component of these scores, whereas sodium intake was
+positively correlated with AMED. The JFGST was positively
+correlated with intakes of carbohydrate, total ﬁber, and vitamin
+C, and negatively correlated with intakes of MUFA, PUFA, n-3
+fatty acids, alcohol, thiamin, ribo ﬂavin, niacin, vitamins B
+6 and
+B12, sodium, iron, and zinc.
+All scores except the JFGST were inversely associated with
+inadequate intakes of most nutrients examined ( n ¼ 16 for the
+DQSJ and HEI-2015, n ¼ 13 for AHEI-2010 and DASH, n ¼ 17 for
+AMED, and n ¼ 4 for JFGST) ( Table 5 ). A higher DQSJ, HEI-
+2015, AHEI-2010, AMED, and DASH were associated with a
+lower prevalence of inadequate intakes of protein; fat (except
+AHEI-2010); SFA; total ﬁber; potassium; vitamins A, B
+6, and C;
+niacin (except DASH); folate; calcium (except AHEI-2010);
+magnesium; and iron. However, the DQSJ, HEI-2015, AHEI-
+2010, and DASH were not associated with inadequate sodium
+intake, and a higher AMED was associated with a higher per-
+centage of participants with inadequate sodium intake. The
+JFGST was associated with a lower prevalence of inadequate
+intakes of fat, carbohydrate, vitamin C, and added sugar.
+Discussion
+In this study, we developed the 10-component DQSJ on the
+basis of the four well-established diet quality scores (HEI-2015,
+AHEI-2010, AMED, and DASH), considering the potential health
+effects and intake level of these components in Japan. We then
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+803
+
+--- page 7 ---
+calculated the DQSJ, HEI-2015, AHEI-2010, AMED, DASH, and
+JFGST using 4-d dietary records of 392 Japanese adults. Similar
+to the HEI-2015, AHEI-2010, and DASH, a higher DQSJ was
+associated with low prevalence of inadequate intake of most
+nutrients. A higher AMED was associated with low prevalence of
+inadequate intake of most nutrients but also with high preva-
+lence of inadequate sodium intake. The JFGST was associated
+with the low prevalence of inadequate intakes of only 4 of 21
+nutrients examined.
+All diet quality scores examined here were also associated
+with demographic factors known to be associated with diet
+quality. For all scores, participants with higher scores were likely
+to be older and nonsmokers (except JFGST), consistent with
+previous Japanese studies [ 23, 76]. On the other hand, no as-
+sociation was found between any of the scores and BMI in the
+present study, which is in line with inconsistent ﬁndings in
+cross-sectional studies in Japan [ 23, 37, 77–79]. This inconsis-
+tency may result from the nature of the cross-sectional design,
+differences in confounding factors adjusted for in each study, or
+underreporting of sugary or fatty food consumption by partici-
+pants with a higher BMI [ 80, 81].
+Consistent with the present ﬁndings, previous studies in other
+countries showed that the HEI-2015, AHEI-2010, AMED, and
+DASH had moderate to strong correlations with one another
+[82–86]. Additionally, as we expected, these four scores were
+relatively strongly correlated with the DQSJ. The highest cor-
+relation was found between the DQSJ and DASH, which may be
+because of similarities of their components and the
+distribution-based scoring system. In contrast, the JFGST had
+weak correlations with the other ﬁve scores. Several components
+of the JFGST include foods which are both favorable and unfa-
+vorable in the other scores. For example, “grain dishes” include
+both whole and reﬁned grain, and “meat and ﬁsh dishes” include
+both ﬁsh and processed meats. Additionally, maximum JFGST
+points were assigned only when intake was within the recom-
+mended range, whereas the other scores do not set upper intake
+limits for favorable components. Therefore, even for favorable
+components, participants had low JFGST scores when their
+intake exceeded the upper limit of the recommended range.
+These differences appear to explain the fundamental difference
+between JFGST and the other scores.
+The fact that only a small number of Japanese studies have
+calculated the HEI-2015 [ 19, 21], Mediterranean diet score
+[22–26], and DASH [23, 26], and none has calculated AHEI-2010,
+may partly be explained by difﬁculties in calculating the scores. For
+example, in Japan, trans fat cannot be estimated using the Standard
+Tables of Food Composition [48], and whole grain intake has been
+rarely assessed [19, 21], mainly owing to the lack of a whole grain
+database. Additionally, the HEI-2015 and AHEI-2010 require
+calculation of cup or ounce equivalents for components. Although
+no study has examined the association of the HEI-2015, Mediter-
+ranean diet score, and DASH with the inadequacy of nutrient intake
+in Japan, a few studies have examined the association of these
+scores with nutrient intake [ 19, 21–23]. Consistent with our re-
+sults, previous Japanese studies showed that Mediterranean diet
+scores were generally associated with favorable dietary intake but
+positively with sodium intake [ 22, 23]. This positive association
+may be explained by positive correlations between sodium intake
+and intake of vegetables, legumes, and ﬁsh (r ¼ 0.25–0.42). Pre-
+vious Japanese studies also reported the association between
+Table 4
+Spearman correlation coef ﬁcients between six diet quality scores and intake of food groups in Japanese adults ( n ¼ 392)
+DQSJ HEI-2015 AHEI-2010 AMED DASH JFGST
+Fruits1 0.59 (0.52, 0.65) 0.60 (0.53, 0.66) 0.40 (0.31, 0.48) 0.45 (0.36, 0.52) 0.55 (0.47, 0.61) 0.37 (0.28, 0.45)
+Vegetables1 0.38 (0.30, 0.46) 0.42 (0.33, 0.50) 0.28 (0.18, 0.37) 0.44 (0.36, 0.52) 0.34 (0.25, 0.42) 0.15 (0.06, 0.25)
+Whole grain 1,2 0.31 (0.21, 0.39) 0.15 (0.05, 0.25) 0.07 ( /C0 0.03, 0.16) 0.27 (0.17, 0.36) 0.36 (0.27, 0.44) /C0 0.01 (/C0 0.11, 0.09)
+Dairy1 0.45 (0.36, 0.52) 0.15 (0.05, 0.24) 0.10 (0.01, 0.20) 0.07 ( /C0 0.03, 0.17) 0.28 (0.19, 0.37) 0.27 (0.18, 0.36)
+Reduced-fat dairy 0.19 (0.10, 0.29) 0.14 (0.04, 0.23) 0.06 ( /C0 0.04, 0.16) 0.10 (0.0, 0.19) 0.37 (0.29, 0.46) 0.18 (0.08, 0.27)
+Nuts1 0.22 (0.13, 0.31) 0.11 (0.01, 0.21) 0.17 (0.07, 0.26) 0.34 (0.25, 0.42) 0.05 ( /C0 0.05, 0.15) /C0 0.02 (/C0 0.12, 0.08)
+Legumes1 0.47 (0.39, 0.54) 0.36 (0.28, 0.45) 0.46 (0.37, 0.53) 0.50 (0.42, 0.57) 0.47 (0.39, 0.54) /C0 0.04 (/C0 0.14, 0.06)
+Fish1 0.48 (0.40, 0.56) 0.26 (0.16, 0.35) 0.32 (0.23, 0.41) 0.42 (0.33, 0.50) 0.19 (0.09, 0.28) /C0 0.13 (/C0 0.22, /C0 0.03)
+Red and processed meat 1 /C0 0.29 (/C0 0.38, /C0 0.20) /C0 0.12 (/C0 0.22, /C0 0.02) /C0 0.28 (/C0 0.37, /C0 0.18) /C0 0.24 (/C0 0.33, /C0 0.14) /C0 0.33 ( /C0 0.42, /C0 0.24) /C0 0.10 (/C0 0.20, /C0 0.01)
+SSBs1 /C0 0.37 (/C0 0.45, /C0 0.28) /C0 0.10 (/C0 0.19, 0.0) /C0 0.53 (/C0 0.60, /C0 0.45) /C0 0.06 (/C0 0.15, 0.04) /C0 0.40 ( /C0 0.48, /C0 0.31) /C0 0.07 (/C0 0.17, 0.03)
+Confectionaries /C0 0.06 (/C0 0.16, 0.04) /C0 0.10 (/C0 0.20, /C0 0.01) /C0 0.13 (/C0 0.23, /C0 0.03) /C0 0.06 (/C0 0.15, 0.04) /C0 0.05 ( /C0 0.15, 0.05) /C0 0.05 (/C0 0.15, 0.05)
+Reﬁned grain /C0 0.08 (/C0 0.18, 0.02) /C0 0.13 (/C0 0.23, /C0 0.03) /C0 0.14 (/C0 0.24, /C0 0.05) 0.0 ( /C0 0.10, 0.10) /C0 0.16 ( /C0 0.26, /C0 0.06) 0.08 ( /C0 0.02, 0.18)
+Eggs 0.0 ( /C0 0.10, 0.10) 0.09 ( /C0 0.01, 0.19) /C0 0.04 (/C0 0.14, 0.06) 0.04 ( /C0 0.06, 0.14) /C0 0.06 ( /C0 0.16, 0.04) /C0 0.06 (/C0 0.16, 0.04)
+Poultry /C0 0.14 (/C0 0.24, /C0 0.04) /C0 0.02 (/C0 0.12, 0.08) /C0 0.08 (/C0 0.18, 0.02) /C0 0.07 (/C0 0.17, 0.03) /C0 0.09 ( /C0 0.19, 0.01) /C0 0.26 (/C0 0.35, /C0 0.16)
+Alcohol beverages 0.05 ( /C0 0.05, 0.14) 0.15 (0.05, 0.25) 0.20 (0.10, 0.29) 0.20 (0.10, 0.29) /C0 0.02 ( /C0 0.12, 0.07) /C0 0.34 (/C0 0.42, /C0 0.25)
+Sugar and syrup 0.26 (0.17, 0.35) 0.24 (0.14, 0.33) 0.14 (0.04, 0.23) 0.25 (0.15, 0.34) 0.15 (0.05, 0.24) 0.09 ( /C0 0.01, 0.18)
+AHEI, Alternate Healthy Eating Index; AMED, Alternate Mediterranean Diet; DQSJ, Diet Quality Score for Japanese; HEI, Healthy Eating Index; JFGST, Japanese Food Guide Spinning Top. Values
+are Spearman correlation coef ﬁcients (95% CI). Intakes of food groups were not energy-adjusted.
+1 These food groups were de ﬁned using the same components as the DQSJ, as described in Supplemental Table 5 .
+2 Values are intake of dry weight of whole grain included in grain foods.
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+804
+
+--- page 8 ---
+Table 5
+Number of participants with inadequate nutrient intake by quartile using the six diet quality scores in Japanese adults ( n ¼ 392)
+DQSJ HEI-2015 AHEI-2010
+Q1 Q2 Q3 Q4 Ptrend Q1 Q2 Q3 Q4 P trend Q1 Q2 Q3 Q4 Ptrend
+N 96 104 84 108 98 98 98 98 98 98 98 98
+Nutrients with DG
+Protein 39 (40.6) 35 (33.7) 22 (26.2) 17 (15.7) <0.001 38 (38.8) 29 (29.6) 22 (22.5) 24 (24.5) 0.019 40 (40.8) 31 (31.6) 29 (29.6) 13 (13.3) <0.001
+Fat 47 (49.0) 41 (39.4) 26 (31.0) 38 (35.2) 0.031 54 (55.1) 36 (36.7) 35 (35.7) 27 (27.6) <0.001 47 (48.0) 34 (34.7) 33 (33.7) 38 (38.8) 0.22
+SFA 82 (85.4) 72 (69.2) 48 (57.1) 66 (61.1) <0.001 84 (85.7) 73 (74.5) 64 (65.3) 47 (48.0) <0.001 75 (76.5) 73 (74.5) 62 (63.3) 58 (59.2) 0.003
+Carbohydrate 31 (32.3) 35 (33.7) 25 (29.8) 22 (20.4) 0.041 30 (30.6) 31 (31.6) 26 (26.5) 26 (26.5) 0.41 25 (25.5) 33 (33.7) 28 (28.6) 27 (27.6) 0.96
+Total ﬁber 93 (96.9) 102 (98.1) 78 (92.9) 82 (75.9) <0.001 98 (100) 93 (94.9) 90 (91.8) 74 (75.5) <0.001 95 (96.9) 95 (96.9) 90 (91.8) 75 (76.5) <0.001
+Sodium 84 (87.5) 91 (87.5) 78 (92.9) 101 (93.5) 0.085 83 (84.7) 94 (95.9) 87 (88.8) 90 (91.8) 0.27 88 (89.8) 89 (90.8) 86 (87.8) 91 (92.9) 0.60
+Potassium 82 (85.4) 67 (64.4) 53 (63.1) 34 (31.5) <0.001 83 (84.7) 64 (65.3) 64 (65.3) 25 (25.5) <0.001 80 (81.6) 59 (60.2) 54 (55.1) 43 (43.9) <0.001
+Nutrients with EAR
+Protein 4 (4.2) 3 (2.9) 1 (1.2) 1 (0.9) 0.096 7 (7.1) 1 (1.0) 1 (1.0) 0 (0.0) 0.002 6 (6.1) 1 (1.0) 1 (1.0) 1 (1.0) 0.026
+Vitamin A 74 (77.1) 76 (73.1) 56 (66.7) 57 (52.8) <0.001 79 (80.6) 66 (67.4) 72 (73.5) 46 (46.9) <0.001 72 (73.5) 72 (73.5) 64 (65.3) 55 (56.1) 0.004
+Thiamin 56 (58.3) 69 (66.4) 51 (60.7) 54 (50.0) 0.14 63 (64.3) 62 (63.3) 57 (58.2) 48 (49.0) 0.019 62 (63.3) 54 (55.1) 59 (60.2) 55 (56.1) 0.45
+Riboﬂavin 36 (37.5) 40 (38.5) 27 (32.1) 21 (19.4) 0.003 43 (43.9) 35 (35.7) 30 (30.6) 16 (16.3) <0.001 32 (32.7) 28 (28.6) 33 (33.7) 31 (31.6) 0.94
+Niacin 12 (12.5) 6 (5.8) 5 (6.0) 3 (2.8) 0.008 14 (14.3) 5 (5.1) 6 (6.1) 1 (1.0) <0.001 15 (15.3) 6 (6.1) 4 (4.1) 1 (1.0) <0.001
+Vitamin B
+6 44 (45.8) 31 (29.8) 19 (22.6) 12 (11.1) <0.001 56 (57.1) 23 (23.5) 18 (18.4) 9 (9.2) <0.001 38 (38.8) 27 (27.6) 25 (25.5) 16 (16.3) <0.001
+Vitamin B 12 14 (14.6) 11 (10.6) 3 (3.6) 5 (4.6) 0.004 11 (11.2) 7 (7.1) 9 (9.2) 6 (6.1) 0.28 15 (15.3) 11 (11.2) 6 (6.1) 1 (1.0) <0.001
+Folate 16 (16.7) 11 (10.6) 7 (8.3) 2 (1.9) <0.001 24 (24.5) 5 (5.1) 4 (4.1) 3 (3.1) <0.001 16 (16.3) 8 (8.2) 8 (8.2) 4 (4.1) 0.005
+Vitamin C 54 (56.3) 41 (39.4) 23 (27.4) 12 (11.1) <0.001 63 (64.3) 37 (37.8) 20 (20.4) 10 (10.2) <0.001 49 (50.0) 32 (32.7) 30 (30.6) 19 (19.4) <0.001
+Calcium 81 (84.4) 76 (73.1) 57 (67.9) 50 (46.3) <0.001 78 (79.6) 74 (75.5) 64 (65.3) 48 (49.0) <0.001 73 (74.5) 65 (66.3) 66 (67.4) 60 (61.2) 0.064
+Magnesium 65 (67.7) 54 (51.9) 32 (38.1) 22 (20.4) <0.001 68 (69.4) 44 (44.9) 43 (43.9) 18 (18.4) <0.001 59 (60.2) 42 (42.9) 41 (41.8) 31 (31.6) <0.001
+Iron 54 (56.3) 47 (45.2) 23 (27.4) 14 (13.0) <0.001 60 (61.2) 35 (35.7) 33 (33.7) 10 (10.2) <0.001 47 (48.0) 42 (42.9) 24 (24.5) 25 (25.5) <0.001
+Zinc 44 (45.8) 44 (42.3) 32 (38.1) 37 (34.3) 0.075 50 (51.0) 37 (37.8) 33 (33.7) 37 (37.8) 0.062 39 (39.8) 36 (36.7) 42 (42.9) 40 (40.8) 0.70
+Copper 3 (3.1) 5 (4.8) 2 (2.4) 0 (0.0) 0.086 8 (8.2) 0 (0.0) 1 (1.0) 1 (1.0) 0.005 4 (4.1) 2 (2.0) 1 (1.0) 3 (3.1) 0.61
+Nutrients with WHO recommendation
+Added sugar
+(5%E)
+69 (71.9) 64 (61.5) 50 (59.5) 67 (62.0) 0.16 62 (63.3) 65 (66.3) 59 (60.2) 64 (65.3) 0.95 76 (77.6) 60 (61.2) 54 (55.1) 60 (61.2) 0.015
+Added sugar
+(10%E)
+22 (22.9) 8 (7.7) 15 (17.9) 11 (10.2) 0.051 17 (17.4) 19 (19.4) 10 (10.2) 10 (10.2) 0.061 29 (29.6) 12 (12.2) 9 (9.2) 6 (6.1) <0.001
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+805
+
+--- page 9 ---
+AMED DASH JFGST
+Q1 Q2 Q3 Q4 P trend Q1 Q2 Q3 Q4 P trend Q1 Q2 Q3 Q4 P trend
+N 115 76 104 97 96 101 107 88 98 98 98 98
+Nutrients with DG
+Protein 46 (40.0) 23 (30.3) 28 (26.9) 16 (16.5) <0.001 42 (43.8) 24 (23.8) 28 (26.2) 19 (21.6) 0.002 33 (33.7) 28 (28.6) 19 (19.4) 33 (33.7) 0.71
+Fat 60 (52.2) 31 (40.8) 29 (27.9) 32 (33.0) <0.001 47 (49.0) 35 (34.7) 42 (39.3) 28 (31.8) 0.038 46 (46.9) 38 (38.8) 39 (39.8) 29 (29.6) 0.018
+SFA 96 (83.5) 56 (73.7) 66 (63.5) 50 (51.6) <0.001 78 (81.3) 70 (69.3) 70 (65.4) 50 (56.8) <0.001 70 (71.4) 68 (69.4) 63 (64.3) 67 (68.4) 0.52
+Carbohydrate 39 (33.9) 25 (32.9) 22 (21.2) 27 (27.8) 0.14 35 (36.5) 28 (27.7) 36 (33.6) 14 (15.9) 0.006 52 (53.1) 30 (30.6) 19 (19.4) 12 (12.2) <0.001
+Total ﬁber 114 (99.1) 70 (92.1) 95 (91.4) 76 (78.4) <0.001 92 (95.8) 99 (98.0) 100 (93.5) 64 (72.7) <0.001 89 (90.8) 89 (90.8) 88 (89.8) 89 (90.8) 0.95
+Sodium 96 (83.5) 69 (90.8) 94 (90.4) 95 (97.9) <0.001 87 (90.6) 94 (93.1) 91 (85.1) 82 (93.2) 0.96 87 (88.8) 86 (87.8) 89 (90.8) 92 (93.9) 0.17
+Potassium 95 (82.6) 50 (65.8) 56 (53.9) 35 (36.1) <0.001 74 (77.1) 68 (67.3) 63 (58.9) 31 (35.2) <0.001 58 (59.2) 62 (63.3) 62 (63.3) 54 (55.1) 0.57
+Nutrients with EAR
+Protein 4 (3.5) 1 (1.3) 4 (3.9) 0 (0.0) 0.20 2 (2.1) 1 (1.0) 5 (4.7) 1 (1.1) 0.96 3 (3.1) 3 (3.1) 2 (2.0) 1 (1.0) 0.29
+Vitamin A 85 (73.9) 55 (72.4) 69 (66.4) 54 (55.7) 0.004 74 (77.1) 67 (66.3) 74 (69.2) 48 (54.6) 0.003 65 (66.3) 65 (66.3) 62 (63.3) 71 (72.5) 0.45
+Thiamin 72 (62.6) 47 (61.8) 66 (63.5) 45 (46.4) 0.033 57 (59.4) 59 (58.4) 67 (62.6) 47 (53.4) 0.52 49 (50.0) 57 (58.2) 63 (64.3) 61 (62.2) 0.057
+Riboﬂavin 44 (38.3) 28 (36.8) 33 (31.7) 19 (19.6) 0.003 33 (34.4) 33 (32.7) 39 (36.5) 19 (21.6) 0.095 27 (27.6) 27 (27.6) 34 (34.7) 36 (36.7) 0.10
+Niacin 15 (13.0) 4 (5.3) 7 (6.7) 0 (0.0) <0.001 8 (8.3) 6 (5.9) 10 (9.4) 2 (2.3) 0.18 4 (4.1) 10 (10.2) 3 (3.1) 9 (9.2) 0.40
+Vitamin B
+6 55 (47.8) 26 (34.2) 20 (19.2) 5 (5.2) <0.001 34 (35.4) 33 (32.7) 30 (28.0) 9 (10.2) <0.001 24 (24.5) 30 (30.6) 30 (30.6) 22 (22.5) 0.75
+Vitamin B12 11 (9.6) 10 (13.2) 10 (9.6) 2 (2.1) 0.047 9 (9.4) 8 (7.9) 11 (10.3) 5 (5.7) 0.48 4 (4.1) 12 (12.2) 6 (6.1) 11 (11.2) 0.19
+Folate 22 (19.1) 8 (10.5) 6 (5.8) 0 (0.0) <0.001 15 (15.6) 10 (9.9) 9 (8.4) 2 (2.3) 0.002 14 (14.3) 7 (7.1) 10 (10.2) 5 (5.1) 0.053
+Vitamin C 68 (59.1) 29 (38.2) 25 (24.0) 8 (8.3) <0.001 48 (50.0) 39 (38.6) 34 (31.8) 9 (10.2) <0.001 41 (41.8) 38 (38.8) 32 (32.7) 19 (19.4) <0.001
+Calcium 88 (76.5) 54 (71.1) 67 (64.4) 55 (56.7) 0.001 77 (80.2) 70 (69.3) 74 (69.2) 43 (48.9) <0.001 69 (70.4) 61 (62.2) 66 (67.4) 68 (69.4) 0.94
+Magnesium 78 (67.8) 44 (57.9) 33 (31.7) 18 (18.6) <0.001 61 (63.5) 49 (48.5) 46 (43.0) 17 (19.3) <0.001 41 (41.8) 48 (49.0) 41 (41.8) 43 (43.9) 1.00
+Iron 63 (54.8) 29 (38.2) 34 (32.7) 12 (12.4) <0.001 48 (50.0) 38 (37.6) 40 (37.4) 12 (13.6) <0.001 37 (37.8) 36 (36.7) 39 (39.8) 26 (26.5) 0.14
+Zinc 53 (46.1) 33 (43.4) 47 (45.2) 24 (24.7) 0.004 40 (41.7) 37 (36.6) 50 (46.7) 30 (34.1) 0.54 39 (39.8) 34 (34.7) 38 (38.8) 46 (46.9) 0.25
+Copper 4 (3.5) 3 (4.0) 3 (2.9) 0 (0.0) 0.11 2 (2.1) 4 (4.0) 4 (3.7) 0 (0.0) 0.35 4 (4.1) 2 (2.0) 4 (4.1) 0 (0.0) 0.13
+Nutrients with WHO recommendation
+Added sugar
+(5%E)
+69 (60.0) 47 (61.8) 73 (70.2) 61 (62.9) 0.42 72 (75.0) 57 (56.4) 63 (58.9) 58 (65.9) 0.30 64 (65.3) 69 (70.4) 63 (64.3) 54 (55.1) 0.093
+Added sugar
+(10%E)
+22 (19.1) 9 (11.8) 14 (13.5) 11 (11.3) 0.13 18 (18.8) 11 (10.9) 15 (14.0) 12 (13.6) 0.46 22 (22.5) 15 (15.3) 7 (7.1) 12 (12.2) 0.017
+AHEI, Alternate Healthy Eating Index; AMED, Alternate Mediterranean Diet; DG, tentative dietary goal for preventing lifestyle-related disease; D QSJ, Diet Quality Score for Japanese; EAR,
+estimated average requirement; HEI, Healthy Eating Index; JFGST, Japanese Food Guide Spinning Top. Values are number (%). P values of the trend of ass ociations were examined using a logistic
+linear regression model with mean values of score in the quartile.
+1Inadequate nutrient intake was evaluated using DRIs for Japanese 2020 (52) or the WHO recommendation concerning added sugar (5% and 10% of total energ y intake) (53) and iron intake (54),
+as described in Supplemental Table 8 .
+Table 5 ( continued)
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+806
+
+--- page 10 ---
+sodium intake and dietary patterns of higher intakes of vegetables,
+legumes, and ﬁsh [87–89]. Considering that sodium was reported
+as a strong risk factor for mortality [43], the inclusion of sodium in
+a diet quality score may be important in Japan. For the HEI-2015
+and DASH, previous studies using a national nutritional survey
+dataset in Japan showed associations with favorable nutrient
+intake, including lower sodium intake [19, 23], despite no associ-
+ation with sodium intake in the present and another previous
+Japanese studies [21]. Additionally, a previous study observed an
+association between the HEI-2015 and low added sugar intake
+[19], whereas we did not observe it. Differences in sample size,
+study population, and dietary assessment methods would partly
+explain these discrepancies.
+The JFGST has been extensively examined for its associations
+with dietary intake compared with the HEI-2015, AHEI-2010,
+AMED, and DASH in Japan. Although the present and previous
+studies observed consistent positive associations with vitamin C
+intake, they also observed various associations with intakes of
+other nutrients, such as protein, SFA, sodium, potassium, cal-
+cium, and iron [ 23, 37–41]. These inconsistent results may raise
+questions about the ability of the JFGST to appropriately assess
+the diet quality of Japanese.
+Similar to the HEI-2015, AHEI-2010, and DASH, the DQSJ
+was associated with low prevalence of inadequate intakes of
+most nutrients, except some nutrients, such as sodium. The
+advantage of the DQSJ is the simpli ﬁed score calculation system
+and clear explanations about food items included in each
+component. Future studies should further evaluate the DQSJ,
+including its associations with biomarkers and health outcomes,
+while making comparisons with other diet quality scores.
+The strength of this study is its use of 4-d dietary records.
+Additionally, the results of this study will act as a guide when
+choosing appropriate diet quality scores according to the pur-
+pose. However, several limitations warrant mention. First, some
+components of the diet quality scores have rarely been investi-
+gated for their association with disease risk in Japan. Consid-
+ering the differences in food intake between Japan and Western
+countries, differences may also exist in the health effects of these
+food groups. For example, the bene ﬁcial effects of whole grain in
+Japan have not been guaranteed, given that brown rice and
+buckwheat noodles (soba) are major whole grain foods in Japan
+but not in most Western countries [ 90, 91].
+Second, for the development of the DQSJ, we had insuf ﬁcient
+information to establish absolute cut-off values for scoring each
+component. Although several diet quality scores determined
+absolute cut-off values using country-speci ﬁc food-based dietary
+guidelines [ 8, 92–94], no such guidelines have yet been devel-
+oped in Japan. Evidence-based country-speci ﬁc food-based di-
+etary guidelines may aid the development of diet quality scores
+for a population. Additionally, sodium intake was scored using
+the distribution of participants rather than an absolute value
+using the DRIs. This is because most participants had a higher
+sodium intake than the DRI values and would therefore have the
+same score if the DRIs were used. Accordingly, it should be noted
+that the highest score of each component does not mean
+adequate intake. In addition, we calculated the total DQSJ with
+equally weighted components. Although it is desirable that each
+component be weighed according to its potential health effects
+[5], evidence for such weighing is insuf ﬁcient in Japan, and
+many other diet quality scores have given individual components
+the same weight [ 5]. With the accumulation of further evidence
+in Japan, our selected components, cut-off points, and scoring
+system of the DQSJ will need to be reconsidered.
+Third, the study participants were not a nationally representa-
+tive sample of the Japanese population. The participants were
+volunteers, most of who worked at welfare facilities. They might
+therefore have been more health-conscious than the general pop-
+ulation, with limited variation in dietary intake. However, the
+mean (SD) values of the HEI-2015 score were comparable with a
+national survey in Japan: 55.3 [9.19] in our study and 52.2 (9.2) in
+the national survey [19]. Additionally, our study participants had
+similar BMI and current smoking status to the national survey [19].
+Finally, this study used the dietary record data to both
+develop and calculate the DQSJ. Although the development
+process also used Japanese dietary intake data obtained in other
+studies, we cannot deny the possible overestimation of associa-
+tions with dietary intake. Additionally, the signi ﬁcant associa-
+tions we observed may not necessarily indicate that the
+associations are nutritionally meaningful. Therefore, the results
+should be interpreted with caution. Further examinations are
+needed against dietary intake in other populations as well as
+against biomarkers.
+In conclusion, the DQSJ, HEI-2015, AHEI-2010, AMED, and
+DASH were associated with the low prevalence of inadequacy of
+nutrient intake, albeit with some exceptions, including a positive
+association between AMED and inadequate sodium intake. The
+JFGST was associated with inadequate intake of few nutrients.
+Given these results and the easiness of score calculation, the
+DQSJ may be suitable to assess diet quality in Japan, but further
+evaluations are needed. This study provides a foundation for
+future research aimed at examining associations between diet
+quality and health outcomes in Japan.
+Funding
+This research was supported in part by Japan Society for the
+Promotion of Science (to FO, JSPS KAKENHI Grant Number
+21J22440). The Japan Society for the Promotion of Science had
+no role in the design, analysis or writing of this article.
+Author disclosures
+The authors report no con ﬂicts of interest.
+Acknowledgments
+The authors thank Guy Harris DO from DMC Corp ( www
+.dmed.co.jp <http://www.dmed.co.jp/>) for editing drafts of
+this manuscript. The authors ’ responsibilities were as follows: SS
+and KA designed survey; SS, KA, and SM conducted the survey;
+FO and KM conceptualized the study; AF provided the database
+of added sugar; KM provided the database of the Food Patterns
+Equivalents Database; FO and RA analyzed the data; FO and KM
+wrote the paper; and AF, NS, RA, and SS provided feedback on
+the manuscript. All authors have read and approved the ﬁnal
+manuscript. Data cannot be made publicly available as the
+database contains sensitive and identifying information. Re-
+strictions were imposed by the Ethics Committee of the Univer-
+sity of Tokyo, Faculty of Medicine.
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+807
+
+--- page 11 ---
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at http
+s://doi.org/10.1016/j.tjnut.2022.11.022.
+References
+[1] GBD 2013 Risk Factors Collaborators, M.H. Forouzanfar, L. Alexander,
+H.R. Anderson, V.F. Bachman, S. Biryukov, et al., Global, regional, and
+national comparative risk assessment of 79 behavioural, environmental
+and occupational, and metabolic risks or clusters of risks in 188
+countries, 1990 –2013: a systematic analysis for the Global Burden of
+Disease Study 2013, Lancet 386 (10010) (2015) 2287 –2323.
+[2] F.B. Hu, Dietary pattern analysis: a new direction in nutritional
+epidemiology, Curr Opin Lipidol 13 (1) (2002) 3 –9.
+[3] G.S. Aljuraiban, R. Gibson, L.M. Oude Griep, N. Okuda, L.M. Steffen,
+L. van Horn, et al., Perspective: the application of a priori diet quality
+scores to cardiovascular disease risk-A critical evaluation of current
+scoring systems, Adv Nutr 11 (1) (2020) 10 –24.
+[4] A. Wirt, C.E. Collins, Diet quality –what is it and does it matter? Public
+Health Nutr 12 (12) (2009) 2473 –2492.
+[5] C. Burggraf, R. Teuber, S. Brosig, T. Meier, Review of a priori dietary
+quality indices in relation to their construction criteria, Nutr Rev 76
+(10) (2018) 747 –764.
+[6] V. Miller, P. Webb, R. Micha, D. Mozaffarian, Global Dietary Database,
+Deﬁning diet quality: a synthesis of dietary quality metrics and their
+validity for the double burden of malnutrition, Lancet Planet Health 4
+(8) (2020) e352 –e370.
+[7] E.T. Kennedy, J. Ohls, S. Carlson, K. Fleming, The healthy eating index:
+design and applications, J Am Diet Assoc 95 (10) (1995) 1103 –1108.
+[8] S.M. Krebs-Smith, T.E. Pannucci, A.F. Subar, S.I. Kirkpatrick,
+J.L. Lerman, J.A. Tooze, et al., Update of the Healthy Eating Index: HEI-
+2015, J Acad Nutr Diet 118 (9) (2018) 1591 –1602.
+[9] M.L. McCullough, D. Feskanich, M.J. Stampfer, E.L. Giovannucci,
+E.B. Rimm, F.B. Hu, et al., Diet quality and major chronic disease risk in
+men and women: moving toward improved dietary guidance, Am J Clin
+Nutr 76 (6) (2002) 1261 –1271.
+[10] S.E. Chiuve, T.T. Fung, E.B. Rimm, F.B. Hu, M.L. McCullough, M. Wang,
+et al., Alternative dietary indices both strongly predict risk of chronic
+disease, J Nutr 142 (6) (2012) 1009 –1018.
+[11] L.J. Appel, T.J. Moore, E. Obarzanek, W.M. Vollmer, L.P. Svetkey,
+F.M. Sacks, et al., A clinical trial of the effects of dietary patterns on
+blood pressure. DASH Collaborative Research Group, N Engl J Med 336
+(16) (1997) 1117 –1124.
+[12] F.M. Sacks, L.P. Svetkey, W.M. Vollmer, L.J. Appel, G.A. Bray, D. Harsha,
+et al., Effects on blood pressure of reduced dietary sodium and the Dietary
+Approaches to Stop Hypertension (DASH) diet. DASH-Sodium
+Collaborative Research Group, N Engl J Med 344 (1) (2001) 3 –10.
+[13] F.M. Sacks, E. Obarzanek, M.M. Windhauser, L.P. Svetkey,
+W.M. Vollmer, M. McCullough, et al., Rationale and design of the
+Dietary Approaches to Stop Hypertension trial (DASH). A multicenter
+controlled-feeding study of dietary patterns to lower blood pressure,
+Ann Epidemiol 5 (2) (1995) 108 –118.
+[14] A. Keys, A. Menotti, M.J. Karvonen, C. Aravanis, H. Blackburn,
+R. Buzina, et al., The diet and 15-year death rate in the seven countries
+study, Am J Epidemiol 124 (6) (1986) 903 –915.
+[15]
+M. Nestle, Mediterranean diets: historical and research overview, Am J
+Clin Nutr 61 (6) (1995) 1313S –1320S (Suppl) .
+[16] J. Morze, A. Danielewicz, G. Hoffmann, L. Schwingshackl, Diet quality
+as assessed by the healthy eating index, alternate healthy eating index,
+Dietary Approaches to Stop Hypertension score, and health outcomes: a
+second update of a systematic review and meta-analysis of cohort
+studies, J Acad Nutr Diet 120 (12) (2020) 1998 –2031, e15 .
+[17] S. Soltani, A. Jayedi, S. Shab-Bidar, N. Becerra-Tom /C19as, J. Salas-Salvad /C19o,
+Adherence to the Mediterranean diet in relation to all-cause mortality: a
+systematic review and dose-response meta-analysis of prospective
+cohort studies, Adv Nutr 10 (6) (2019) 1029 –1039.
+[18] K. Murakami, N. Shinozaki, A. Fujiwara, X. Yuan, A. Hashimoto,
+H. Fujihashi, et al., A systematic review of principal component
+analysis-derived dietary patterns in Japanese adults: are major dietary
+patterns reproducible within a country? Adv Nutr 10 (2) (2019)
+237–249.
+[19] K. Murakami, M.B.E. Livingstone, A. Fujiwara, S. Sasaki, Application of
+the Healthy Eating Index-2015 and the Nutrient-Rich Food Index 9.3 for
+assessing overall diet quality in the Japanese context: different
+nutritional concerns from the US, PLOS ONE 15 (1) (2020), e0228318 .
+[20] P.M. Waijers, E.J. Feskens, M.C. Ock /C19e, A critical review of prede ﬁned
+diet quality scores, Br J Nutr 97 (2) (2007) 219 –231.
+[21] K. Murakami, M.B.E. Livingstone, A. Fujiwara, S. Sasaki,
+Reproducibility and relative validity of the Healthy Eating Index-2015
+and Nutrient-Rich Food Index 9.3 estimated by comprehensive and
+brief diet history questionnaires in Japanese adults, Nutrients 11 (10)
+(2019) 2540 .
+[22] M. Kanauchi, K. Kanauchi, Development of a Mediterranean diet score
+adapted to Japan and its relation to obesity risk, Food Nutr Res 60
+(2016), 32172 .
+[23] K. Murakami, M.B.E. Livingstone, S. Sasaki, Diet quality scores in
+relation to metabolic risk factors in Japanese adults: a cross-sectional
+analysis from the 2012 National Health and Nutrition Survey, Japan,
+Eur J Nutr 58 (5) (2019) 2037 –2050.
+[24] A. Menotti, D. Kromhout, P.E. Puddu, A. Alberti-Fidanza, P. Hollman,
+A. Kafatos, et al., Baseline fatty acids, food groups, a diet score and 50-
+year all-cause mortality rates. An ecological analysis of the Seven
+Countries Study, Ann Med England 49 (8) (2017) 718 –727.
+[25] M.L. Wahlqvist, I. Darmadi-Blackberry, A. Kouris-Blazos, D. Jolley,
+B. Steen, W. Lukito, et al., Does diet matter for survival in long-lived
+cultures? Asia Pac J Clin Nutr 14 (1) (2005) 2 –6.
+[26] M. Kanauchi, K. Kanauchi, Diet quality and adherence to a healthy diet
+in Japanese male workers with untreated hypertension, BMJ Open 5 (7)
+(2015), e008404 .
+[27] Y. Tomata, T. Watanabe, Y. Sugawara, W.-T. Chou, M. Kakizaki, I. Tsuji,
+Dietary patterns and incident functional disability in elderly Japanese:
+the Ohsaki Cohort 2006 study, J Gerontol A Biol Sci Med Sci 69 (7)
+(2014) 843 –851.
+[28] Y. Tomata, S. Zhang, Y. Kaiho, F. Tanji, Y. Sugawara, I. Tsuji, Nutritional
+characteristics of the Japanese diet: a cross-sectional study of the
+correlation between Japanese Diet Index and nutrient intake among
+community-based elderly Japanese, Nutrition 57 (2019) 115 –121.
+[29] E. Okada, K. Nakamura, S. Ukawa, K. Wakai, C. Date, H. Iso, et al., The
+Japanese food score and risk of all-cause, CVD and cancer mortality: the
+Japan Collaborative Cohort Study, Br J Nutr 120 (4) (2018) 464 –471.
+[30] Y. Nakamura, H. Ueshima, T. Okamura, T. Kadowaki, T. Hayakawa,
+Y. Kita, et al., A Japanese diet and 19-year mortality: National
+Integrated Project for Prospective Observation of Non-Communicable
+Diseases and its Trends in the Aged, 1980, Br J Nutr 101 (11) (2009)
+1696–1705.
+[31] S. Kumagai, S. Watanabe, H. Shibata, H. Amano, Y. Fujiwara, S. Shinkai,
+et al., Effects of dietary variety on declines in high-level functional
+capacity in elderly people living in a community, Nihon Koshu Eisei
+Zasshi Japan 50 (12) (2003) 1117 –1124 (in Japanese; English abstract) .
+[32] T. Imai, K. Miyamoto, A. Sezaki, F. Kawase, Y. Shirai, C. Abe, et al.,
+Traditional Japanese diet score - association with obesity, incidence of
+ischemic heart disease, and healthy life expectancy in a global
+comparative study, J Nutr Health Aging 23 (8) (2019) 717 –724.
+[33] Y. Kimura, T. Wada, M. Ishine, Y. Ishimoto, Y. Kasahara, A. Konno, et
+al., Food diversity is closely associated with activities of daily living,
+depression, and quality of life in community-dwelling elderly people,
+J Am Geriatr Soc 57 (5) (2009) 922 –924.
+[34] S. Zhang, Y. Tomata, Y. Sugawara, T. Tsuduki, I. Tsuji, The Japanese
+dietary pattern is associated with longer disability-free survival time in
+the general elderly population in the Ohsaki Cohort 2006 study, J Nutr
+149 (7) (2019) 1245 –1251.
+[35] S. Zhang, R. Otsuka, Y. Tomata, H. Shimokata, C. Tange, M. Tomida, et
+al., A cross-sectional study of the associations between the traditional
+Japanese diet and nutrient intakes: the NILS-LSA project, Nutr J 18 (1)
+(2019) 43 .
+[36] K. Kurotani, S. Akter, I. Kashino, A. Goto, T. Mizoue, M. Noda, et al.,
+Quality of diet and mortality among Japanese men and women:
+Japan Public Health Center based prospective study, BMJ 352 (2016)
+i1209.
+[37] T. Nishimura, K. Murakami, M.B. Livingstone, S. Sasaki, K. Uenishi,
+Japan Dietetic Students ’ Study for Nutrition and Biomarkers Group,
+Adherence to the food-based Japanese dietary guidelines in relation to
+metabolic risk factors in young Japanese women, Br J Nutr 114 (4)
+(2015) 645 –653.
+[38] N. Kuriyama, K. Murakami, M.B.E. Livingstone, H. Okubo, S. Kobayashi,
+H. Suga, et al., Development of a food-based diet quality score for
+Japanese: associations of the score with nutrient intakes in young,
+middle-aged and older Japanese women, J Nutr Sci 5 (2016) e41 .
+[39] S. Oba, C. Nagata, K. Nakamura, K. Fujii, T. Kawachi, N. Takatsuka, et
+al., Diet based on the Japanese Food Guide Spinning Top and
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+808
+
+--- page 12 ---
+subsequent mortality among men and women in a general Japanese
+population, J Am Diet Assoc 109 (9) (2009) 1540 –1547.
+[40] M. Okuda, A. Fujiwara, S. Sasaki, Adherence to the Japanese food
+guide: the association between three scoring systems and
+cardiometabolic risks in Japanese adolescents, Nutrients 14 (1) (2021)
+43.
+[41] D. Watanabe, K. Kurotani, T. Yoshida, H. Nanri, Y. Watanabe, H. Date,
+et al., Adherence to the food-based Japanese dietary guidelines and
+prevalence of poor oral health-related quality of life among older
+Japanese adults in the Kyoto-Kameoka study, Br J Nutr 128 (3) (2022)
+467–476.
+[42] N. Yoshiike, F. Hayashi, Y. Takemi, K. Mizoguchi, F. Seino, A new food
+guide in Japan: the Japanese Food Guide Spinning Top, Nutr Rev 65 (4)
+(2007) 149 –154.
+[43] GBD 2017 Diet Collaborators, Health effects of dietary risks in 195
+countries, 1990 –2017: a systematic analysis for the Global Burden of
+Disease Study 2017, Lancet 393 (10184) (2019) 1958 –1972.
+[44] A.S. Gabriel, K. Ninomiya, H. Uneyama, The role of the Japanese
+traditional diet in healthy and sustainable dietary patterns around the
+world, Nutrients 10 (2) (2018) 173 .
+[45] S. Tsugane, Why has Japan become the world ’s most long-lived
+country: insights from a food and nutrition perspective, Eur J Clin Nutr
+75 (6) (2021) 921 –928.
+[46] K. Asakura, K. Uechi, Y. Sasaki, S. Masayasu, S. Sasaki, Estimation of
+sodium and potassium intakes assessed by two 24 h urine collections in
+healthy Japanese adults: a nationwide study, Br J Nutr 112 (7) (2014)
+1195–1205.
+[47] K. Asakura, K. Uechi, S. Masayasu, S. Sasaki, Sodium sources in the
+Japanese diet: difference between generations and sexes, Public Health
+Nutr 19 (11) (2016) 2011 –2023.
+[48] Ministry of Education Culture, Sports, Science and Technology Japan.
+Standard tables of food composition in Japan 2015 (7th revision),
+Documentation and Table [Internet], 2015 [cited November 1, 2020],
+https://www.mext.go.jp/a_menu/syokuhinseibun/1365295.htm (in
+Japanese).
+[49] A. Fujiwara, K. Murakami, K. Asakura, K. Uechi, M. Sugimoto,
+H.C. Wang, et al., Estimation of starch and sugar intake in a Japanese
+population based on a newly developed food composition database,
+Nutrients 10 (10) (2018) 1474 .
+[50] M. Yamada, S. Sasaki, K. Murakami, Y. Takahashi, H. Okubo, N. Hirota,
+et al., Estimation of trans fatty acid intake in Japanese adults using 16-
+day diet records based on a food composition database developed for
+the Japanese population, J Epidemiol 20 (2) (2010) 119 –127.
+[51] T.T. Fung, M.L. McCullough, P.K. Newby, J.E. Manson, J.B. Meigs,
+N. Rifai, et al., Diet-quality scores and plasma concentrations of markers
+of in ﬂammation and endothelial dysfunction, Am J Clin Nutr 82 (1)
+(2005) 163 –173.
+[52] T.T. Fung, S.E. Chiuve, M.L. McCullough, K.M. Rexrode, G. Logroscino,
+F.B. Hu, Adherence to a DASH-style diet and risk of coronary heart
+disease and stroke in women, Arch Intern Med 168 (7) (2008) 713 –720.
+[53] A. Abdelhamid, A. Jennings, R.P.G. Hayhoe, V.E. Awuzudike,
+A.A. Welch, High variability of food and nutrient intake exists across the
+Mediterranean Dietary Pattern-a systematic review, Food Sci Nutr 8 (9)
+(2020) 4907 –4918.
+[54] S. Soltani, T. Arablou, A. Jayedi, A. Salehi-Abargouei, Adherence to the
+Dietary Approaches to Stop Hypertension (DASH) diet in relation to all-
+cause and cause-speci ﬁc mortality: a systematic review and dose-
+response meta-analysis of prospective cohort studies, Nutr J 19 (1)
+(2020) 37 .
+[55] S.S. Lim, T. Vos, A.D. Flaxman, G. Danaei, K. Shibuya, H. Adair-Rohani,
+et al., A comparative risk assessment of burden of disease and injury
+attributable to 67 risk factors and risk factor clusters in 21 regions,
+1990–2010: a systematic analysis for the Global Burden of Disease
+Study 2010, Lancet 380 (9859) (2012) 2224 –2260.
+[56] A. von Ruesten, A.K. Illner, B. Buijsse, C. Heidemann, H. Boeing,
+Adherence to recommendations of the German food pyramid and risk of
+chronic diseases: results from the EPIC-Potsdam study, Eur J Clin Nutr
+64 (11) (2010) 1251 –1259.
+[57] R. Micha, S. Khatibzadeh, P. Shi, K.G. Andrews, R.E. Engell,
+D. Mozaffarian, et al., Global, regional and national consumption of
+major food groups in 1990 and 2010: a systematic analysis including
+266 country-speci ﬁc nutrition surveys worldwide, BMJ Open 5 (9)
+(2015), e008705 .
+[58] K. Murakami, M.B.E. Livingstone, S. Sasaki, Thirteen-year trends in
+dietary patterns among Japanese adults in the National Health and
+Nutrition Survey 2003 –2015: continuous westernization of the
+Japanese diet, Nutrients 10 (8) (2018) 994 .
+[59] R. Mathews, Y. Chu, Global review of whole grain de ﬁnitions and
+health claims, Nutr Rev 78 (Suppl 1) (2020) 98 –106.
+[60] J.W. van der Kamp, K. Poutanen, C.J. Seal, D.P. Richardson, The
+HEALTHGRAIN de ﬁnition of ‘whole grain ’, Food Nutr Res 58 (1)
+(2014), 22100 .
+[61] L. D’Elia, M. Dinu, F. So ﬁ, M. Volpe, P. Strazzullo, SINU Working Group,
+Endorsed by SIPREC. 100% Fruit juice intake and cardiovascular risk: a
+systematic review and meta-analysis of prospective and randomised
+controlled studies, Eur J Nutr 60 (5) (2021) 2449 –2467.
+[62] Z. Semnani-Azad, T.A. Khan, S. Blanco Mejia, R.J. de Souza, L.A. Leiter,
+C.W.C. Kendall, et al., Association of major food sources of fructose-
+containing sugars with incident metabolic syndrome: a systematic
+review and meta-analysis, JAMA Netw Open 3 (7) (2020), e209993 .
+[63] B. Pan, L. Ge, H. Lai, Q. Wang, Q. Wang, Q. Zhang, et al., Association of
+soft drink and 100% fruit juice consumption with all-cause mortality,
+cardiovascular diseases mortality, and cancer mortality: a systematic
+review and dose-response meta-analysis of prospective cohort studies,
+Crit Rev Food Sci Nutr 62 (32) (2022) 8908 –8919.
+[64] A. Zurbau, F. Au-Yeung, S. Blanco Mejia, T.A. Khan, V. Vuksan,
+E. Jovanovski, et al., Relation of different fruit and vegetable sources
+with incident cardiovascular outcomes: a systematic review and meta-
+analysis of prospective cohort studies, J Am Heart Assoc 9 (19) (2020),
+e017728.
+[65] N. Becerra-Tom/C19as, I. Paz-Graniel, C.W.C. Kendall, H. Kahleova,
+D. Raheli/C19c, J.L. Sievenpiper, et al., Nut consumption and incidence of
+cardiovascular diseases and cardiovascular disease mortality: a meta-
+analysis of prospective cohort studies, Nutr Rev 77 (10) (2019) 691–709.
+[66] E.P. Neale, L.C. Tapsell, V. Guan, M.J. Batterham, The effect of nut
+consumption on markers of in ﬂammation and endothelial function: a
+systematic review and meta-analysis of randomised controlled trials,
+BMJ Open 7 (11) (2017), e016863 .
+[67] J. Tang, Y. Wan, M. Zhao, H. Zhong, J.S. Zheng, F. Feng, Legume and
+soy intake and risk of type 2 diabetes: a systematic review and meta-
+analysis of prospective cohort studies, Am J Clin Nutr 111 (3) (2020)
+677–688.
+[68] H. Li, J. Li, Y. Shen, J. Wang, D. Zhou, Legume consumption and all-
+cause and cardiovascular disease mortality, BioMed Res Int 2017
+(2017), 8450618 .
+[69] D. Mohan, A. Mente, M. Dehghan, S. Rangarajan, M. O ’Donnell, W. Hu,
+et al., Associations of ﬁsh consumption with risk of cardiovascular
+disease and mortality among individuals with or without vascular
+disease from 58 countries, JAMA Intern Med 181 (5) (2021) 631 –649.
+[70] N. Namazi, N.R. Brett, N. Bellissimo, B. Larijani, J. Heshmati,
+L. Azadbakht, The association between types of seafood intake and the
+risk of type 2 diabetes: a systematic review and meta-analysis of
+prospective cohort studies, Health Promot Perspect 9 (3) (2019)
+164–173.
+[71] Ministry of Health, Labour and Welfare Japan, Dietary Intake
+References for Japanese (2020) Development Study Group Report
+[Internet], Ministry of Health, Labour and Welfare, Japan, 2019 [cited
+March 28, 2022], https://www.mhlw.go.jp/stf/newpage_08517.html
+(in Japanese).
+[72] World Health Organization, Guideline: Sugars intake for adults and
+children [Internet], World Health Organization, Geneva, 2015. cited
+July 1, 2020], http://apps.who.int/iris/bitstream/10665/149782/1/9
+789241549028_eng.pdf?ua¼1.
+[73] L. Allen, B. de Benoist, O. Dary, R. Hurrell, Guidelines on food
+fortiﬁcation with micronutrients, World Health Organization and Food
+and Agricultural Organization of the United Nations, Geneva,
+Switzerland, 2006 .
+[74] Ministry of Health, Labour and Welfare Japan, Dietary Reference
+Intakes for Japanese (2015) [Internet], Ministry of Health, Labour and
+Welfare, Japan, 2018 [cited July 7, 2020], http://www.mhlw.go.jp/st
+f/seisakunitsuite/bunya/0000208970.html (in Japanese).
+[75] Institute of Medicine (US) Subcommittee on Interpretation and Uses of
+Dietary Reference Intakes, Institute of Medicine (US) Standing
+Committee on the Scienti ﬁc Evaluation of Dietary Reference Intakes.
+DRI Dietary Reference Intakes: applications in dietary assessment,
+National Academies Press (US), Washington, DC, 2000 .
+[76] K. Kurotani, K. Ishikawa-Takata, H. Takimoto, Diet quality of Japanese
+adults with respect to age, sex, and income level in the National
+Health and Nutrition Survey, Japan, Public Health Nutr 23 (5) (2020)
+821–832.
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+809
+
+--- page 13 ---
+[77] H. Okubo, S. Sasaki, K. Murakami, M.K. Kim, Y. Takahashi, Y. Hosoi, et
+al., Three major dietary patterns are all independently related to the
+risk of obesity among 3760 Japanese women aged 18 –20 years, Int J
+Obes (Lond) 32 (3) (2008) 541 –549.
+[78] H. Nanri, K. Nakamura, M. Hara, Y. Higaki, T. Imaizumi, N. Taguchi, et
+al., Association between dietary pattern and serum C-reactive protein in
+Japanese men and women, J Epidemiol 21 (2) (2011) 122 –131.
+[79] A. Nanri, D. Yoshida, T. Yamaji, T. Mizoue, R. Takayanagi, S. Kono,
+Dietary patterns and C-reactive protein in Japanese men and women,
+Am J Clin Nutr 87 (5) (2008) 1488 –1496.
+[80] B.L. Heitmann, L. Lissner, Dietary underreporting by obese individuals –
+is it speci ﬁc or non-speci ﬁc? BMJ 311 (7011) (1995) 986 –989.
+[81] B.L. Heitmann, L. Lissner, M. Osler, Do we eat less fat, or just report so?
+Int J Obes Relat Metab Disord 24 (4) (2000) 435 –442.
+[82] H. Kim, E.A. Hu, K.E. Wong, B. Yu, L.M. Steffen, S.B. Seidelmann, et al.,
+Serum metabolites associated with healthy diets in African Americans
+and European Americans, J Nutr 151 (1) (2021) 40 –49.
+[83] M. Hashemian, M.S. Farvid, H. Poustchi, G. Murphy, A. Etemadi,
+A. Hekmatdoost, et al., The application of six dietary scores to a Middle
+Eastern population: a comparative analysis of mortality in a prospective
+study, Eur J Epidemiol 34 (4) (2019) 371 –382.
+[84] S. Juli /C19an-Serrano, J. Reedy, K. Robien, R. Stolzenberg-Solomon,
+Adherence to 5 diet quality indices and pancreatic cancer risk in a large
+US prospective cohort, Am J Epidemiol 191 (9) (2022) 1584 –1600.
+[85] A.A. Myneni, G.A. Giovino, A.E. Millen, M.J. LaMonte, J. Wactawski-
+Wende, M.L. Neuhouser, et al., Indices of diet quality and risk of lung
+cancer in the Women ’s Health Initiative observational study, J Nutr 151
+(6) (2021) 1618 –1627.
+[86] Q. Wang, M. Hashemian, S.G. Sepanlou, M. Sharafkhah, H. Poustchi,
+M. Khoshnia, et al., Dietary quality using four dietary indices and lung
+cancer risk: the Golestan Cohort Study (GCS), Cancer Causes Control 32
+(5) (2021) 493 –503.
+[87] T. Shimazu, S. Kuriyama, A. Hozawa, K. Ohmori, Y. Sato, N. Nakaya, et
+al., Dietary patterns and cardiovascular disease mortality in Japan: a
+prospective cohort study, Int J Epidemiol 36 (3) (2007) 600 –609.
+[88] A. Nanri, T. Mizoue, T. Shimazu, J. Ishihara, R. Takachi, M. Noda, et al.,
+Dietary patterns and all-cause, cancer, and cardiovascular disease
+mortality in Japanese men and women: the Japan public health center-
+based prospective study, PLOS ONE 12 (4) (2017), e0174848 .
+[89] T. Ito, K. Tanisawa, R. Kawakami, C. Usui, K. Ishii, K. Suzuki, et al.,
+Micronutrient intake adequacy in men and women with a healthy
+Japanese dietary pattern, Nutrients 12 (1) (2019) 6 .
+[90] G .Z o n g ,A .G a o ,F . B .H u ,Q .S u n ,W h o l eg r a i ni n t a k ea n dm o r t a l i t y
+from all causes, cardiovascular disease, and cancer: a meta-analysis
+of prospective cohort studies, Circulation 133 (24) (2016)
+2370–2380.
+[91] C.R. McGill, V.L. Fulgoni 3rd, L. Devareddy, Ten-year trends in ﬁ
+ber and
+whole grain intakes and food sources for the United States population:
+National Health and Nutrition Examination Survey 2001 –2010,
+Nutrients 7 (2) (2015) 1119 –1130.
+[92] M.G. Thorpe, C.M. Milte, D. Crawford, S.A. McNaughton, A revised
+Australian dietary guideline index and its association with key
+sociodemographic factors, health behaviors and body mass index in
+peri-retirement aged adults, Nutrients 8 (3) (2016) 160 .
+[93] M. Looman, E.J. Feskens, M. de Rijk, S. Meijboom, S. Biesbroek,
+E.H. Temme, et al., Development and evaluation of the Dutch Healthy
+Diet Index 2015, Public Health Nutr 20 (13) (2017) 2289 –2299.
+[94] Y.Q. Yuan, F. Li, R.H. Dong, J.S. Chen, G.S. He, S.G. Li, et al., The
+development of a Chinese healthy eating index and its application in the
+general population, Nutrients 9 (9) (2017) 977 .
+F. Oono et al. The Journal of Nutrition 153 (2023) 798 –810
+810

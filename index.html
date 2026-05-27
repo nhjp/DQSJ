@@ -1,11 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <title>DQSJ - 食習慣質問票</title>
-</head>
-<body>
-  <h1>DQSJ 食習慣質問票</h1>
-  <p>コンテンツを準備中です。</p>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DQSJ 食習慣質問票</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <section class="login-screen" id="loginScreen" aria-labelledby="loginHeading">
+      <div class="login-panel">
+        <p class="eyebrow">Diet Quality Score Japan</p>
+        <h1 id="loginHeading">DQSJ 食習慣質問票</h1>
+        <p class="lead">IDを入力して質問票を開始してください。</p>
+        <label class="login-field">
+          <span>ID</span>
+          <input id="loginRespondentId" type="text" autocomplete="off" placeholder="IDを入力">
+        </label>
+        <p class="login-error" id="loginError" hidden>IDを入力してください。</p>
+        <button type="button" id="startButton">開始</button>
+      </div>
+      <section class="source-card login-source" aria-labelledby="loginSourceHeading">
+        <h2 id="loginSourceHeading">引用</h2>
+        <p>
+          Oono F, Murakami K, Fujiwara A, Shinozaki N, Adachi R, Asakura K, Masayasu S, Sasaki S.
+          Development of a Diet Quality Score for Japanese and Comparison With Existing Diet Quality Scores Regarding Inadequacy of Nutrient Intake.
+          <em>The Journal of Nutrition</em>. 2023;153:798-810.
+          <a href="https://doi.org/10.1016/j.tjnut.2022.11.022" target="_blank" rel="noreferrer">doi:10.1016/j.tjnut.2022.11.022</a>
+        </p>
+      </section>
+    </section>
+
+    <header class="app-header" id="appHeader" hidden>
+      <div class="header-main">
+        <p class="eyebrow">Diet Quality Score Japan</p>
+        <h1>DQSJ 食習慣質問票</h1>
+        <p class="lead">
+          過去1か月間の習慣的な食事を振り返り、もっとも近い回答を選択してください。
+        </p>
+      </div>
+      <div class="header-tools" aria-label="入力情報">
+        <div class="id-field">
+          <span>ID</span>
+          <strong id="currentRespondentId"></strong>
+        </div>
+        <div class="status-pill" id="completionStatus">0 / 12 回答</div>
+      </div>
+    </header>
+
+    <main class="app-shell" id="appShell" hidden>
+      <section class="questions-section" aria-labelledby="questionsHeading">
+        <section class="profile-section" aria-labelledby="profileHeading">
+          <div class="section-head compact">
+            <div>
+              <p class="section-kicker">基本情報</p>
+              <h2 id="profileHeading">年齢・身体情報</h2>
+            </div>
+          </div>
+          <div class="profile-grid">
+            <label class="profile-field">
+              <span>年齢（歳）</span>
+              <input id="profileAge" type="number" inputmode="numeric" min="18" max="120" placeholder="例：45">
+            </label>
+            <label class="profile-field">
+              <span>性別</span>
+              <select id="profileSex">
+                <option value="">選択してください</option>
+                <option value="female">女性</option>
+                <option value="male">男性</option>
+                <option value="other">その他</option>
+                <option value="no_answer">回答しない</option>
+              </select>
+            </label>
+            <label class="profile-field">
+              <span>身長（cm）</span>
+              <input id="profileHeight" type="number" inputmode="decimal" min="100" max="230" step="0.1" placeholder="例：165">
+            </label>
+            <label class="profile-field">
+              <span>体重（kg）</span>
+              <input id="profileWeight" type="number" inputmode="decimal" min="20" max="250" step="0.1" placeholder="例：60">
+            </label>
+          </div>
+          <p class="profile-gate-message" id="profileGateMessage">基本情報を入力すると、回答完了後に結果を表示できます。</p>
+        </section>
+
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">質問票</p>
+            <h2 id="questionsHeading">12問</h2>
+          </div>
+          <div class="progress-wrap" aria-label="回答進捗">
+            <div class="progress-bar">
+              <span id="progressFill"></span>
+            </div>
+            <span id="progressText">0%</span>
+          </div>
+        </div>
+        <div id="questionsList" class="questions-list"></div>
+
+        <div class="result-gate" id="resultGate">
+          <h3>結果を表示</h3>
+          <p id="resultGateMessage">回答状況を確認しています。</p>
+          <ul id="missingList" class="missing-list"></ul>
+          <button type="button" id="showResultsButton" disabled>結果を表示</button>
+        </div>
+      </section>
+
+      <aside class="results-panel" id="resultsPanel" aria-labelledby="resultsHeading" hidden>
+        <div class="score-block">
+          <div class="score-ring" id="scoreRing" aria-hidden="true">
+            <div>
+              <strong id="scoreValue">0</strong>
+              <span>/ 30</span>
+            </div>
+          </div>
+          <div class="score-copy">
+            <p class="section-kicker">自動採点</p>
+            <h2 id="resultsHeading">結果</h2>
+            <p id="evaluationText"></p>
+          </div>
+        </div>
+
+        <div class="summary-grid" aria-label="分類別スコア">
+          <div class="meter-row">
+            <div class="meter-label">
+              <span>増やしたい食品</span>
+              <strong id="positiveScore">0 / 21</strong>
+            </div>
+            <div class="meter"><span id="positiveMeter"></span></div>
+          </div>
+          <div class="meter-row">
+            <div class="meter-label">
+              <span>控えたい食品・飲料</span>
+              <strong id="limitScore">0 / 6</strong>
+            </div>
+            <div class="meter"><span id="limitMeter"></span></div>
+          </div>
+          <div class="meter-row">
+            <div class="meter-label">
+              <span>塩分の目安</span>
+              <strong id="saltScore">0 / 3</strong>
+            </div>
+            <div class="meter"><span id="saltMeter"></span></div>
+          </div>
+        </div>
+
+        <div class="bmi-card" id="bmiCard">
+          <h3>BMIと年齢別の目標範囲</h3>
+          <div class="bmi-main">
+            <strong id="bmiValue">-</strong>
+            <span id="bmiStatus">-</span>
+          </div>
+          <div class="bmi-gauge" id="bmiGauge" aria-label="BMIの位置"></div>
+          <p id="bmiRangeText"></p>
+          <p id="bmiWeightRangeText"></p>
+          <p id="bmiAdvice"></p>
+        </div>
+
+        <div class="focus-box">
+          <h3>重点ポイント</h3>
+          <ol id="focusList">
+            <li>回答すると、点数を伸ばしやすい項目が表示されます。</li>
+          </ol>
+        </div>
+
+        <div class="chart-section">
+          <div class="chart-heading">
+            <div>
+              <h3>12項目チャート</h3>
+              <p>各項目の点数を満点比にそろえて表示します。</p>
+            </div>
+            <div class="chart-legend" aria-label="チャート凡例">
+              <span><i class="legend-user"></i>あなた</span>
+            </div>
+          </div>
+          <div id="radarChart" class="radar-chart" role="img" aria-label="12項目の多角形比較チャート"></div>
+        </div>
+
+        <div class="paper-summary">
+          <h3>元論文をふまえた見方</h3>
+          <p id="paperSummary"></p>
+        </div>
+
+        <div class="feedback-section">
+          <h3>項目別フィードバック</h3>
+          <div id="feedbackList" class="feedback-list"></div>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="copyButton">結果をコピー</button>
+          <button type="button" id="printButton">結果だけ印刷 / PDF保存</button>
+          <button type="button" id="resetButton" class="secondary">リセット</button>
+        </div>
+
+        <p class="notice">
+          採点はPDF「DQSJ質問票 スコアリング」の配点に基づきます。評価区分と文章フィードバックは、元論文の要点をもとにしたアプリ内の目安です。
+        </p>
+      </aside>
+
+      <section class="source-card" aria-labelledby="sourceHeading">
+        <h2 id="sourceHeading">引用</h2>
+        <p>
+          Oono F, Murakami K, Fujiwara A, Shinozaki N, Adachi R, Asakura K, Masayasu S, Sasaki S.
+          Development of a Diet Quality Score for Japanese and Comparison With Existing Diet Quality Scores Regarding Inadequacy of Nutrient Intake.
+          <em>The Journal of Nutrition</em>. 2023;153:798-810.
+          <a href="https://doi.org/10.1016/j.tjnut.2022.11.022" target="_blank" rel="noreferrer">doi:10.1016/j.tjnut.2022.11.022</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="app-footer" id="appFooter" hidden>
+      <span>食習慣の質問票 最終更新日：2025/06/07</span>
+      <span>スコアリングシート：満点30点</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
 </html>
