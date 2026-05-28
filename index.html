@@ -11,12 +11,16 @@
       <div class="login-panel">
         <p class="eyebrow">Diet Quality Score Japan</p>
         <h1 id="loginHeading">DQSJ 食習慣質問票</h1>
-        <p class="lead">IDを入力して質問票を開始してください。</p>
+        <p class="lead">IDとパスワードを入力して質問票を開始してください。</p>
         <label class="login-field">
           <span>ID</span>
           <input id="loginRespondentId" type="text" autocomplete="off" placeholder="IDを入力">
         </label>
-        <p class="login-error" id="loginError" hidden>IDを入力してください。</p>
+        <label class="login-field">
+          <span>パスワード</span>
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="パスワードを入力">
+        </label>
+        <p class="login-error" id="loginError" hidden>IDとパスワードを確認してください。</p>
         <button type="button" id="startButton">開始</button>
       </div>
       <section class="source-card login-source" aria-labelledby="loginSourceHeading">
@@ -26,6 +30,12 @@
           Development of a Diet Quality Score for Japanese and Comparison With Existing Diet Quality Scores Regarding Inadequacy of Nutrient Intake.
           <em>The Journal of Nutrition</em>. 2023;153:798-810.
           <a href="https://doi.org/10.1016/j.tjnut.2022.11.022" target="_blank" rel="noreferrer">doi:10.1016/j.tjnut.2022.11.022</a>
+        </p>
+        <p class="credit-note">
+          本アプリは、上記論文およびDQSJ質問票・スコアリング資料（CC BY 4.0）を参照し、Naoki HirotaがWebブラウザ上で回答・自動採点できるように作成したものです。DQSJ質問票およびDQSJの作成者は論文著者らです。
+        </p>
+        <p class="credit-note warning-note">
+          このアプリの内容・実装・表示結果について、論文著者らへ問い合わせることは一切しないでください。
         </p>
       </section>
     </section>
@@ -61,16 +71,27 @@
               <span>年齢（歳）</span>
               <input id="profileAge" type="number" inputmode="numeric" min="18" max="120" placeholder="例：45">
             </label>
-            <label class="profile-field">
+            <fieldset class="profile-field sex-field">
               <span>性別</span>
-              <select id="profileSex">
-                <option value="">選択してください</option>
-                <option value="female">女性</option>
-                <option value="male">男性</option>
-                <option value="other">その他</option>
-                <option value="no_answer">回答しない</option>
-              </select>
-            </label>
+              <div class="sex-options" id="profileSexOptions" role="radiogroup" aria-label="性別">
+                <label>
+                  <input type="radio" name="profileSex" value="female">
+                  <span>女性</span>
+                </label>
+                <label>
+                  <input type="radio" name="profileSex" value="male">
+                  <span>男性</span>
+                </label>
+                <label>
+                  <input type="radio" name="profileSex" value="other">
+                  <span>その他</span>
+                </label>
+                <label>
+                  <input type="radio" name="profileSex" value="no_answer">
+                  <span>回答しない</span>
+                </label>
+              </div>
+            </fieldset>
             <label class="profile-field">
               <span>身長（cm）</span>
               <input id="profileHeight" type="number" inputmode="decimal" min="100" max="230" step="0.1" placeholder="例：165">
@@ -135,9 +156,9 @@
             </div>
             <div class="meter"><span id="limitMeter"></span></div>
           </div>
-          <div class="meter-row">
-            <div class="meter-label">
-              <span>塩分の目安</span>
+            <div class="meter-row">
+              <div class="meter-label">
+              <span>食塩の目安</span>
               <strong id="saltScore">0 / 3</strong>
             </div>
             <div class="meter"><span id="saltMeter"></span></div>
@@ -187,13 +208,12 @@
         </div>
 
         <div class="actions">
-          <button type="button" id="copyButton">結果をコピー</button>
-          <button type="button" id="printButton">結果だけ印刷 / PDF保存</button>
+          <button type="button" id="summaryButton">結果を出力</button>
           <button type="button" id="resetButton" class="secondary">リセット</button>
         </div>
 
         <p class="notice">
-          採点はPDF「DQSJ質問票 スコアリング」の配点に基づきます。評価区分と文章フィードバックは、元論文の要点をもとにしたアプリ内の目安です。
+          採点はPDF「DQSJ質問票 スコアリング」の配点に基づきます。評価区分と文章フィードバックは、元論文の要点をもとにしたアプリ内の目安です。本アプリはNaoki Hirotaが作成したものであり、質問票・DQSJの作成者は論文著者らです。このアプリについて論文著者らへ問い合わせることは一切しないでください。
         </p>
       </aside>
 
@@ -205,10 +225,34 @@
           <em>The Journal of Nutrition</em>. 2023;153:798-810.
           <a href="https://doi.org/10.1016/j.tjnut.2022.11.022" target="_blank" rel="noreferrer">doi:10.1016/j.tjnut.2022.11.022</a>
         </p>
+        <p class="credit-note">
+          本アプリは、上記論文およびDQSJ質問票・スコアリング資料（CC BY 4.0）を参照し、Naoki HirotaがWebブラウザ上で回答・自動採点できるように作成したものです。DQSJ質問票およびDQSJの作成者は論文著者らです。
+        </p>
+        <p class="credit-note warning-note">
+          このアプリの内容・実装・表示結果について、論文著者らへ問い合わせることは一切しないでください。
+        </p>
       </section>
     </main>
 
+    <section class="record-modal" id="recordSummary" role="dialog" aria-labelledby="recordSummaryHeading" aria-modal="true" hidden>
+      <div class="record-panel">
+        <div class="record-toolbar">
+          <div>
+            <p class="section-kicker">記録用まとめ</p>
+            <h2 id="recordSummaryHeading">結果を出力</h2>
+          </div>
+          <div class="record-toolbar-actions">
+            <button type="button" id="savePdfButton">PDF保存 / 印刷</button>
+            <button type="button" id="closeSummaryButton" class="secondary">閉じる</button>
+          </div>
+        </div>
+        <div id="recordSummaryContent"></div>
+      </div>
+    </section>
+
     <footer class="app-footer" id="appFooter" hidden>
+      <span>アプリ作成：Naoki Hirota</span>
+      <span>質問票・DQSJ作成：Oono et al. (2023)</span>
       <span>食習慣の質問票 最終更新日：2025/06/07</span>
       <span>スコアリングシート：満点30点</span>
     </footer>

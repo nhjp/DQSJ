@@ -1,6 +1,6 @@
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
-import { extname, join, normalize, resolve } from "node:path";
+import { extname, resolve, sep } from "node:path";
 
 const root = resolve(import.meta.dirname);
 const port = Number(process.env.PORT || 4173);
@@ -15,10 +15,12 @@ const types = {
 
 createServer((request, response) => {
   const url = new URL(request.url || "/", `http://${request.headers.host}`);
-  const requestedPath = normalize(decodeURIComponent(url.pathname));
-  const target = resolve(join(root, requestedPath === "/" ? "index.html" : requestedPath));
+  const pathname = decodeURIComponent(url.pathname);
+  const relativePath = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
+  const target = resolve(root, relativePath);
+  const rootWithSep = root.endsWith(sep) ? root : `${root}${sep}`;
 
-  if (!target.startsWith(root) || !existsSync(target) || !statSync(target).isFile()) {
+  if (!(target === root || target.startsWith(rootWithSep)) || !existsSync(target) || !statSync(target).isFile()) {
     response.writeHead(404, { "content-type": "text/plain; charset=utf-8" });
     response.end("Not found");
     return;

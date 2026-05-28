@@ -1,4 +1,5 @@
 const MAX_SCORE = 30;
+const LOGIN_PASSWORD = "JONA123";
 
 const questions = [
   {
@@ -118,6 +119,81 @@ const questions = [
   }
 ];
 
+const feedbackHints = {
+  q1: {
+    subject: "果物",
+    enough: "果物は十分に摂れているようです。",
+    moderate: "果物はあと少し増やせると、さらに良くなりそうです。",
+    improve: "果物が足りないようです。もう少し果物の量や頻度を増やせると良いでしょう。"
+  },
+  q2: {
+    subject: "豆類",
+    enough: "豆類は十分に摂れているようです。",
+    moderate: "豆類はあと少し増やせると、さらに良くなりそうです。",
+    improve: "豆類が足りないようです。豆腐、納豆、豆乳などをもう少し増やせると良いでしょう。"
+  },
+  q3: {
+    subject: "魚",
+    enough: "魚は十分に摂れているようです。",
+    moderate: "魚はあと少し増やせると、さらに良くなりそうです。",
+    improve: "魚が足りないようです。週2〜3回以上を目安に増やせると良いでしょう。"
+  },
+  q4: {
+    subject: "加工肉",
+    enough: "加工肉は十分に控えられているようです。",
+    moderate: "加工肉はあと少し控えられると、さらに良くなりそうです。",
+    improve: "加工肉が多いようです。ソーセージ、ハム、ベーコンなどの頻度を少し控えられると良いでしょう。"
+  },
+  q5: {
+    subject: "赤肉",
+    enough: "赤肉は十分に控えられているようです。",
+    moderate: "赤肉はあと少し控えられると、さらに良くなりそうです。",
+    improve: "赤肉が多いようです。牛肉、豚肉、羊肉の頻度を少し控えられると良いでしょう。"
+  },
+  q6: {
+    subject: "ナッツ",
+    enough: "ナッツは十分に摂れているようです。",
+    moderate: "ナッツはあと少し増やせると、さらに良くなりそうです。",
+    improve: "ナッツが足りないようです。無塩のものを少量ずつ増やせると良いでしょう。"
+  },
+  q7: {
+    subject: "全粒穀物",
+    enough: "全粒穀物は十分に摂れているようです。",
+    moderate: "全粒穀物はあと少し増やせると、さらに良くなりそうです。",
+    improve: "全粒穀物が足りないようです。玄米、雑穀米、全粒粉パンなどを取り入れられると良いでしょう。"
+  },
+  q8: {
+    subject: "野菜",
+    enough: "野菜は十分に摂れているようです。",
+    moderate: "野菜はあと少し増やせると、さらに良くなりそうです。",
+    improve: "野菜が足りないようです。1日3〜4皿を目安に少しずつ増やせると良いでしょう。"
+  },
+  q9: {
+    subject: "乳製品",
+    enough: "乳製品は十分に摂れているようです。",
+    moderate: "乳製品はあと少し増やせると、さらに良くなりそうです。",
+    improve: "乳製品が足りないようです。牛乳、ヨーグルト、チーズなどをもう少し取り入れられると良いでしょう。"
+  },
+  q10: {
+    subject: "甘い飲み物",
+    enough: "甘い飲み物は十分に控えられているようです。",
+    moderate: "甘い飲み物はあと少し控えられると、さらに良くなりそうです。",
+    improve: "甘い飲み物が多いようです。水やお茶に置き換える回数を増やせると良いでしょう。"
+  },
+  q11: {
+    subject: "みそ汁・スープ",
+    enough: "みそ汁・スープの頻度は十分に控えられているようです。",
+    moderate: "みそ汁・スープはあと少し控えられると、さらに良くなりそうです。",
+    improve: "みそ汁・スープが多いようです。頻度や量を少し控えられると良いでしょう。"
+  },
+  q12: {
+    subject: "味付け",
+    enough: "味付けは薄味寄りで整っているようです。",
+    moderate: "味付けはあと少し薄味に近づけると、さらに良くなりそうです。",
+    improve: "味付けが濃いめのようです。もう少し薄味を意識できると良いでしょう。"
+  }
+};
+
 const state = loadState();
 
 const loginScreen = document.querySelector("#loginScreen");
@@ -125,11 +201,12 @@ const appHeader = document.querySelector("#appHeader");
 const appShell = document.querySelector("#appShell");
 const appFooter = document.querySelector("#appFooter");
 const loginRespondentId = document.querySelector("#loginRespondentId");
+const loginPassword = document.querySelector("#loginPassword");
 const loginError = document.querySelector("#loginError");
 const startButton = document.querySelector("#startButton");
 const currentRespondentId = document.querySelector("#currentRespondentId");
 const profileAge = document.querySelector("#profileAge");
-const profileSex = document.querySelector("#profileSex");
+const profileSexInputs = [...document.querySelectorAll('input[name="profileSex"]')];
 const profileHeight = document.querySelector("#profileHeight");
 const profileWeight = document.querySelector("#profileWeight");
 const profileGateMessage = document.querySelector("#profileGateMessage");
@@ -156,10 +233,16 @@ const focusList = document.querySelector("#focusList");
 const radarChart = document.querySelector("#radarChart");
 const paperSummary = document.querySelector("#paperSummary");
 const feedbackList = document.querySelector("#feedbackList");
+const recordSummary = document.querySelector("#recordSummary");
+const recordSummaryContent = document.querySelector("#recordSummaryContent");
+const summaryButton = document.querySelector("#summaryButton");
+const savePdfButton = document.querySelector("#savePdfButton");
+const closeSummaryButton = document.querySelector("#closeSummaryButton");
 
 loginRespondentId.value = state.respondentId || "";
+loginPassword.value = "";
 profileAge.value = state.profile.age || "";
-profileSex.value = state.profile.sex || "";
+setProfileSexValue(state.profile.sex || "");
 profileHeight.value = state.profile.height || "";
 profileWeight.value = state.profile.weight || "";
 
@@ -171,7 +254,17 @@ loginRespondentId.addEventListener("input", () => {
   loginError.hidden = true;
 });
 
+loginPassword.addEventListener("input", () => {
+  loginError.hidden = true;
+});
+
 loginRespondentId.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    loginPassword.focus();
+  }
+});
+
+loginPassword.addEventListener("keydown", (event) => {
   if (event.key === "Enter") {
     startQuestionnaire();
   }
@@ -179,13 +272,19 @@ loginRespondentId.addEventListener("keydown", (event) => {
 
 startButton.addEventListener("click", startQuestionnaire);
 profileAge.addEventListener("input", updateProfile);
-profileSex.addEventListener("change", updateProfile);
+profileSexInputs.forEach((input) => input.addEventListener("change", updateProfile));
 profileHeight.addEventListener("input", updateProfile);
 profileWeight.addEventListener("input", updateProfile);
-document.querySelector("#copyButton").addEventListener("click", copyResults);
-document.querySelector("#printButton").addEventListener("click", printResultsOnly);
+summaryButton.addEventListener("click", showRecordSummary);
+savePdfButton.addEventListener("click", printRecordSummary);
+closeSummaryButton.addEventListener("click", closeRecordSummary);
 document.querySelector("#resetButton").addEventListener("click", resetAll);
 showResultsButton.addEventListener("click", showResults);
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !recordSummary.hidden) {
+    closeRecordSummary();
+  }
+});
 
 function scores(labels, values) {
   return labels.map((label, index) => ({
@@ -299,16 +398,7 @@ function updateEvaluation(total) {
 }
 
 function updateFocusList() {
-  const candidates = questions
-    .filter((question) => state.answers[question.id] !== undefined)
-    .map((question) => ({
-      title: question.title.replace("どのくらいの頻度で", ""),
-      loss: question.max - getQuestionScore(question),
-      advice: question.advice
-    }))
-    .filter((item) => item.loss > 0)
-    .sort((a, b) => b.loss - a.loss)
-    .slice(0, 3);
+  const candidates = getFocusCandidates();
 
   if (!candidates.length) {
     focusList.innerHTML = "<li>現時点で満点です。</li>";
@@ -318,6 +408,19 @@ function updateFocusList() {
   focusList.innerHTML = candidates
     .map((item) => `<li>${item.advice}（+${formatScore(item.loss)}点の余地）</li>`)
     .join("");
+}
+
+function getFocusCandidates() {
+  return questions
+    .filter((question) => state.answers[question.id] !== undefined)
+    .map((question) => ({
+      title: question.title.replace("どのくらいの頻度で", ""),
+      loss: question.max - getQuestionScore(question),
+      advice: question.advice
+    }))
+    .filter((item) => item.loss > 0)
+    .sort((a, b) => b.loss - a.loss)
+    .slice(0, 3);
 }
 
 function updatePaperFeedback(total) {
@@ -330,39 +433,36 @@ function updatePaperFeedback(total) {
     `あなたのDQSJは${formatScore(total)}点で、満点比では${scoreLevel}です。`,
     "元論文では、DQSJは果物、野菜、全粒穀物、乳製品、ナッツ、豆類、魚、赤肉・加工肉、甘い飲み物、ナトリウムの10構成要素で食事の質を見ます。",
     "DQSJが高い人ほど、たんぱく質、食物繊維、カリウム、カルシウム、マグネシウム、鉄、複数のビタミンなどで不足が少ない傾向が示されています。",
-    `今回の内訳は、増やしたい食品 ${formatScore(positiveTotal)}/21、控えたい食品・飲料 ${formatScore(limitTotal)}/6、塩分の目安 ${formatScore(saltTotal)}/3 です。食塩は日本の食事で特に重要ですが、高得点でも適正摂取を保証しない点に注意してください。`
+    `今回の内訳は、増やしたい食品 ${formatScore(positiveTotal)}/21、控えたい食品・飲料 ${formatScore(limitTotal)}/6、食塩の目安 ${formatScore(saltTotal)}/3 です。食塩は日本の食事で特に重要ですが、高得点でも適正摂取を保証しない点に注意してください。`
   ].join("");
 
   feedbackList.innerHTML = questions.map((question, index) => {
     const score = getQuestionScore(question);
-    const answer = getAnswer(question);
     const ratio = score / question.max;
     const signal = getSignal(ratio);
-    const className = signal.level === "blue" ? "" : signal.level === "yellow" ? "caution" : "alert";
-    const action = ratio >= 0.85 ? "現在の習慣はこの項目ではよい方向です。" : question.advice;
+    const className = signal.level === "blue" ? "good" : signal.level === "yellow" ? "caution" : "alert";
     const userPercent = Math.round(ratio * 100);
+    const hint = getFeedbackHint(question, ratio);
 
     return `
       <article class="feedback-card ${className}">
         <div class="feedback-title">
           <span>${index + 1}. ${question.title}</span>
-          <span class="signal-badge ${signal.level === "yellow" ? "yellow" : signal.level === "red" ? "red" : ""}">${signal.label}</span>
+          ${renderSignalBadge(signal)}
         </div>
         <div class="comparison-bar" aria-label="${question.title}の満点比">
           <div class="bar-track">
             <span class="bar-fill" style="width:${userPercent}%"></span>
           </div>
           <div class="bar-scale">
-            <span>0%</span>
-            <span>あなた ${userPercent}%（${formatScore(score)}/${formatScore(question.max)}）</span>
-            <span>100%</span>
-          </div>
+          <span>0%</span>
+          <span>あなた ${userPercent}%（${formatScore(score)}/${formatScore(question.max)}）</span>
+          <span>100%</span>
         </div>
-        <p>回答：${answer.label}</p>
-        <p>${action}</p>
-        <p>${question.paperNote}</p>
-      </article>
-    `;
+      </div>
+      <p class="feedback-hint">${hint}</p>
+    </article>
+  `;
   }).join("");
 }
 
@@ -409,12 +509,31 @@ function updateRadarChart() {
 
 function getSignal(ratio) {
   if (ratio >= 0.8) {
-    return { level: "blue", label: "青信号" };
+    return { level: "blue", label: "青信号", icon: "●" };
   }
   if (ratio >= 0.5) {
-    return { level: "yellow", label: "黄信号" };
+    return { level: "yellow", label: "黄信号", icon: "▲" };
   }
-  return { level: "red", label: "赤信号" };
+  return { level: "red", label: "赤信号", icon: "×" };
+}
+
+function renderSignalBadge(signal) {
+  const className = signal.level === "yellow" ? "yellow" : signal.level === "red" ? "red" : "";
+  return `<span class="signal-badge ${className}"><span class="signal-icon" aria-hidden="true">${signal.icon}</span>${signal.label}</span>`;
+}
+
+function getFeedbackHint(question, ratio) {
+  const hints = feedbackHints[question.id];
+  if (!hints) {
+    return ratio >= 0.8 ? "十分に整っているようです。" : question.advice;
+  }
+  if (ratio >= 0.8) {
+    return hints.enough;
+  }
+  if (ratio >= 0.5) {
+    return hints.moderate;
+  }
+  return hints.improve;
 }
 
 function categoryTotal(category) {
@@ -453,16 +572,18 @@ function setAnswerLock(locked) {
   questionsList.querySelectorAll('input[type="radio"]').forEach((input) => {
     input.disabled = locked;
   });
-  [profileAge, profileSex, profileHeight, profileWeight].forEach((input) => {
+  [profileAge, profileHeight, profileWeight, ...profileSexInputs].forEach((input) => {
     input.disabled = locked;
   });
 }
 
 function startQuestionnaire() {
   const id = loginRespondentId.value.trim();
-  if (!id) {
+  const password = loginPassword.value.trim();
+  if (!id || password !== LOGIN_PASSWORD) {
+    loginError.textContent = !id ? "IDを入力してください。" : "パスワードが違います。";
     loginError.hidden = false;
-    loginRespondentId.focus();
+    (!id ? loginRespondentId : loginPassword).focus();
     return;
   }
 
@@ -471,13 +592,14 @@ function startQuestionnaire() {
   state.profile = { age: "", sex: "", height: "", weight: "" };
   state.started = true;
   state.resultsRevealed = false;
+  loginPassword.value = "";
   persistState();
   questionsList.querySelectorAll('input[type="radio"]').forEach((input) => {
     input.checked = false;
     input.disabled = false;
   });
   profileAge.value = "";
-  profileSex.value = "";
+  setProfileSexValue("");
   profileHeight.value = "";
   profileWeight.value = "";
   updateScreen();
@@ -498,7 +620,7 @@ function updateScreen() {
 function updateProfile() {
   state.profile = {
     age: profileAge.value.trim(),
-    sex: profileSex.value,
+    sex: getProfileSexValue(),
     height: profileHeight.value.trim(),
     weight: profileWeight.value.trim()
   };
@@ -535,7 +657,10 @@ function updateBmiResult() {
   bmiStatus.className = status.className;
   bmiGauge.innerHTML = renderBmiGauge(bmi, target);
   bmiRangeText.textContent = `${state.profile.age}歳の目標BMI範囲は ${target.min.toFixed(1)}〜${target.max.toFixed(1)} kg/m² です。`;
-  bmiWeightRangeText.textContent = `現在の身長 ${formatNumber(state.profile.height)} cm の場合、目標BMIに対応する体重は ${weightRange.min.toFixed(1)}〜${weightRange.max.toFixed(1)} kg です。`;
+  bmiWeightRangeText.innerHTML = `
+    <span>現在の身長 ${formatNumber(state.profile.height)} cm での目標体重の幅</span>
+    <strong>${weightRange.min.toFixed(1)}〜${weightRange.max.toFixed(1)} kg</strong>
+  `;
   bmiAdvice.textContent = status.advice;
 }
 
@@ -570,20 +695,24 @@ function renderBmiGauge(bmi, target) {
   const lowWidth = ((target.min - min) / span) * 100;
   const goodWidth = ((target.max - target.min) / span) * 100;
   const highWidth = 100 - lowWidth - goodWidth;
+  const goodStart = lowWidth;
+  const goodEnd = lowWidth + goodWidth;
   const pointer = ((clamp(bmi) - min) / span) * 100;
 
   return `
     <div class="bmi-gauge-track">
-      <span class="bmi-segment low" style="width:${lowWidth}%">やせ</span>
-      <span class="bmi-segment good" style="width:${goodWidth}%">適正</span>
-      <span class="bmi-segment high" style="width:${highWidth}%">肥満</span>
+      <span class="bmi-segment low" style="left:0%; width:${lowWidth}%">やせ</span>
+      <span class="bmi-segment good" style="left:${goodStart}%; width:${goodWidth}%">適正</span>
+      <span class="bmi-segment high" style="left:${goodEnd}%; width:${highWidth}%">肥満</span>
+      <span class="bmi-boundary" style="left:${goodStart}%"></span>
+      <span class="bmi-boundary" style="left:${goodEnd}%"></span>
       <span class="bmi-pointer" style="left:${pointer}%"></span>
     </div>
     <div class="bmi-scale-labels">
-      <span>BMI ${min}</span>
-      <span>${target.min.toFixed(1)}</span>
-      <span>${target.max.toFixed(1)}</span>
-      <span>BMI ${max}以上</span>
+      <span class="edge-start" style="left:0%">BMI ${min}</span>
+      <span style="left:${goodStart}%">${target.min.toFixed(1)}</span>
+      <span style="left:${goodEnd}%">${target.max.toFixed(1)}</span>
+      <span class="edge-end" style="left:100%">BMI ${max}以上</span>
     </div>
   `;
 }
@@ -662,10 +791,20 @@ function getMissingProfileItems() {
   return missing;
 }
 
+function getProfileSexValue() {
+  return profileSexInputs.find((input) => input.checked)?.value || "";
+}
+
+function setProfileSexValue(value) {
+  profileSexInputs.forEach((input) => {
+    input.checked = input.value === value;
+  });
+}
+
 function getScoreColor(total) {
   const ratio = total / MAX_SCORE;
-  if (ratio >= 0.8) return "#2f8f83";
-  if (ratio >= 0.6) return "#3769b1";
+  if (ratio >= 0.8) return "#6f4aa8";
+  if (ratio >= 0.6) return "#5f63b6";
   if (ratio >= 0.4) return "#c8871f";
   return "#d95d4f";
 }
@@ -689,81 +828,118 @@ function getSexLabel(value) {
   return labels[value] || "未入力";
 }
 
-function copyResults() {
-  const total = questions.reduce((sum, question) => sum + getQuestionScore(question), 0);
-  const rows = questions.map((question, index) => {
-    const answer = getAnswer(question);
-    const answerText = answer ? answer.label : "未回答";
-    return `${index + 1}. ${question.title} ${answerText} / ${formatScore(getQuestionScore(question))}点`;
-  });
-  const text = [
-    "DQSJ 食習慣質問票 結果",
-    `ID: ${state.respondentId || "未入力"}`,
-    `年齢: ${state.profile.age}歳`,
-    `性別: ${getSexLabel(state.profile.sex)}`,
-    `身長: ${state.profile.height}cm`,
-    `体重: ${state.profile.weight}kg`,
-    `BMI: ${bmiValue.textContent}（${bmiStatus.textContent}）`,
-    `合計: ${formatScore(total)} / 30点`,
-    `評価: ${resultsHeading.textContent}`,
-    "",
-    paperSummary.textContent,
-    "",
-    ...rows
-  ].join("\n");
+function showRecordSummary() {
+  if (!state.started || !isComplete() || !isProfileComplete() || !state.resultsRevealed) {
+    return;
+  }
 
-  writeClipboard(text).then(() => {
-    const button = document.querySelector("#copyButton");
-    const original = button.textContent;
-    button.textContent = "コピー済み";
-    setTimeout(() => {
-      button.textContent = original;
-    }, 1400);
-  }).catch(() => {
-    const button = document.querySelector("#copyButton");
-    const original = button.textContent;
-    button.textContent = "コピー不可";
-    setTimeout(() => {
-      button.textContent = original;
-    }, 1400);
-  });
+  const total = questions.reduce((sum, question) => sum + getQuestionScore(question), 0);
+  const focusItems = getFocusCandidates();
+  const dateLabel = new Intl.DateTimeFormat("ja-JP", {
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(new Date());
+  const itemRows = questions.map((question, index) => {
+    const score = getQuestionScore(question);
+    const ratio = score / question.max;
+    const signal = getSignal(ratio);
+    const label = feedbackHints[question.id]?.subject || `質問${index + 1}`;
+    const hint = getFeedbackHint(question, ratio);
+
+    return `
+      <li class="record-item">
+        <div>
+          <strong>${index + 1}. ${label}</strong>
+          <span>${hint}</span>
+        </div>
+        <div class="record-item-score">
+          ${renderSignalBadge(signal)}
+          <span>${formatScore(score)} / ${formatScore(question.max)}</span>
+        </div>
+      </li>
+    `;
+  }).join("");
+
+  recordSummaryContent.innerHTML = `
+    <article class="record-sheet">
+      <div class="record-sheet-head">
+        <div>
+          <p>Diet Quality Score Japan</p>
+          <h3>DQSJ 食習慣質問票 結果記録</h3>
+        </div>
+        <div class="record-meta">
+          <span>ID：${state.respondentId || "未入力"}</span>
+          <span>表示日：${dateLabel}</span>
+        </div>
+      </div>
+
+      <div class="record-score-row">
+        <div class="record-score-main">
+          <span>合計</span>
+          <strong>${formatScore(total)} / 30</strong>
+          <em>${resultsHeading.textContent}</em>
+        </div>
+        <div class="record-profile">
+          <span>年齢：${state.profile.age}歳</span>
+          <span>性別：${getSexLabel(state.profile.sex)}</span>
+          <span>BMI：${bmiValue.textContent}（${bmiStatus.textContent}）</span>
+        </div>
+      </div>
+
+      <div class="record-summary-grid">
+        <div><span>増やしたい食品</span><strong>${formatScore(categoryTotal("positive"))} / 21</strong></div>
+        <div><span>控えたい食品・飲料</span><strong>${formatScore(categoryTotal("limit"))} / 6</strong></div>
+        <div><span>食塩の目安</span><strong>${formatScore(categoryTotal("salt"))} / 3</strong></div>
+      </div>
+
+      <section class="record-focus">
+        <h4>重点ポイント</h4>
+        <ol>
+          ${focusItems.length ? focusItems.map((item) => `<li>${item.advice}</li>`).join("") : "<li>現時点で満点です。</li>"}
+        </ol>
+      </section>
+
+      <section class="record-items">
+        <h4>項目別の記録</h4>
+        <ul>${itemRows}</ul>
+      </section>
+
+      <p class="record-note">スマホではこの画面をスクリーンショットで保存できます。PDFにしたい場合は「PDF保存 / 印刷」を押してください。</p>
+    </article>
+  `;
+  recordSummary.hidden = false;
+  document.body.classList.add("record-open");
 }
 
-function printResultsOnly() {
-  document.body.classList.add("print-results-only");
+function closeRecordSummary() {
+  recordSummary.hidden = true;
+  document.body.classList.remove("record-open");
+}
+
+function printRecordSummary() {
+  if (recordSummary.hidden) {
+    return;
+  }
+  document.body.classList.add("record-printing");
   window.print();
 }
 
 window.addEventListener("afterprint", () => {
-  document.body.classList.remove("print-results-only");
+  document.body.classList.remove("record-printing");
 });
 
-function writeClipboard(text) {
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    return navigator.clipboard.writeText(text);
-  }
-
-  const textarea = document.createElement("textarea");
-  textarea.value = text;
-  textarea.setAttribute("readonly", "");
-  textarea.style.position = "fixed";
-  textarea.style.inset = "0 auto auto -9999px";
-  document.body.appendChild(textarea);
-  textarea.select();
-  const copied = document.execCommand("copy");
-  textarea.remove();
-  return copied ? Promise.resolve() : Promise.reject(new Error("copy failed"));
-}
-
 function resetAll() {
+  closeRecordSummary();
   state.answers = {};
   state.respondentId = "";
   state.profile = { age: "", sex: "", height: "", weight: "" };
   state.started = false;
   state.resultsRevealed = false;
   loginRespondentId.value = "";
+  loginPassword.value = "";
   profileAge.value = "";
-  profileSex.value = "";
+  setProfileSexValue("");
   profileHeight.value = "";
   profileWeight.value = "";
   loginError.hidden = true;
